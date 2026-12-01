@@ -1,7 +1,17 @@
-title: Brewing_Chapter3_OldMan
+title: Brewing_Chapter3_OldMan3
 ---
 <<if $is_served == false>>
-    Old Man: This is just a test to see if the number 3 works.
+    Old Man: This is old man forg ending text!
+<<elseif $is_served == true and $is_pref == true>>
+    Old Man: That's my pref!
+<<else>>
+    Old Man: That's not my pref!
+<<endif>>
+===
+title: Brewing_Chapter3_OldMan4
+---
+<<if $is_served == false>>
+    Old Man: This is old man army ending text!
 <<elseif $is_served == true and $is_pref == true>>
     Old Man: That's my pref!
 <<else>>

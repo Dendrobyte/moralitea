@@ -71,10 +71,12 @@ var BREWING_CHAPTER_CUSTOMER_ORDER = {
 		{"name": "SketchyFarmer", "pref": TEA_TYPES.ENGLISH_BREAKFAST},
 		# have the sketchy farmer come by, say something about choices mattering
 		], # and so on for day 2
-	# TODO: Need to have alternate paths, could do a dictionary for 3 and clause the third
-	3: [
-		{"name": "OldMan", "pref": TEA_TYPES.ENGLISH_BREAKFAST}
+	3: [ # this is 3 and forg ending, all need the 3 metadata
+		{"name": "OldMan", "pref": TEA_TYPES.ENGLISH_BREAKFAST, "metadata": 3}
 		],
+	4: [ # this is 3 and army ending (conditional in the customer actions), all need the 4 metadata
+		{"name": "OldMan", "pref": TEA_TYPES.ENGLISH_BREAKFAST, "metadata": 4}
+	]
 }
 
 # "Now whenever we run any scene in the project, this script will always be loaded."
