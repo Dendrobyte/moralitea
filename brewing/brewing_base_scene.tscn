@@ -66,16 +66,16 @@ text = "Lavendar"
 transform = Transform3D(0.47608224, 0.52252275, -0.70733005, 0.52252257, 0.47886854, 0.7054466, 0.70732987, -0.7054465, -0.045049116, 0.5001545, -0.49882317, 0)
 text = "Lavendar"
 
-[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=607364963]
-transform = Transform3D(1, 0, 0, 0, 0.6770943, 0.7358963, 0, -0.7358963, 0.6770943, 0.097, 6.242157, -5.8342404)
+[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=1981335446]
+transform = Transform3D(0.7870206, 0, 0, 0, -0.06539087, 0.7842994, 0, -0.7842994, -0.06539087, 4.012527, 4.042154, -0.46109948)
 light_color = Color(0.88744664, 0.9392632, 0.9274047, 1)
-light_energy = 5.719
+light_energy = 5.012
 omni_range = 28.72214
 
-[node name="OmniLight3D" type="OmniLight3D" parent="OmniLight3D" unique_id=1981335446]
-transform = Transform3D(1, 0, 0, 0, 0.6770942, 0.7358962, 0, -0.7358962, 0.6770942, 0.097, -7.7084656, 7.001652)
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=607364963]
+transform = Transform3D(0.7870206, 0, 0, 0, 0.53288716, 0.5791656, 0, -0.5791656, 0.53288716, -4.0629506, 6.242157, 1.4494687)
 light_color = Color(0.88744664, 0.9392632, 0.9274047, 1)
-light_energy = 0.735
+light_energy = 6.591
 omni_range = 28.72214
 
 [node name="brewing_env" parent="." unique_id=1281848148 instance=ExtResource("4_th32l")]

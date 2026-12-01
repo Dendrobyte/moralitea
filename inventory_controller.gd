@@ -46,7 +46,12 @@ var num_to_info = {
 		{"type": TEA_TYPES.ENGLISH_BREAKFAST, "quantity": 1},
 		],
 	3: [
-		{}
+		{"type": TEA_TYPES.BULLET_GREEN, "quantity": 0},
+		{"type": TEA_TYPES.LAVENDER_MINT, "quantity": 0},
+		{"type": TEA_TYPES.OOLONG, "quantity": 0},
+		{"type": TEA_TYPES.WHITE, "quantity": 0}, # one must be saved for forg for the choice
+		{"type": TEA_TYPES.LEMON_GINGER, "quantity": 0},
+		{"type": TEA_TYPES.ENGLISH_BREAKFAST, "quantity": 0},
 		],
 }
 

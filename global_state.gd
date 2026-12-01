@@ -95,5 +95,5 @@ func WHICH_ENDING():
 		return "Forg"
 	if ARMY_ENDING:
 		return "Army"
-
-# TODO: Some on ready or whatever to load saves, blah blah
+	else:
+		return "" # TODO: technically possible?

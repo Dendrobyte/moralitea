@@ -95,6 +95,11 @@ func _enter_tree():
 					cont_on_shelf = 0
 		else:
 			item_node.set_script(item_script)
+		# TODO: Script when interacting with the medal to zoom in?
+
+		var medal_stand = brewing_env.get_node("MedalStand")
+		if GlobalState.WHICH_ENDING() != "Army":
+			medal_stand.hide()
 
 		# For specific items, wire up signals here
 		if item_name == "ServeTray":
