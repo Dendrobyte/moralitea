@@ -1,5 +1,8 @@
 extends Node
 
+#### zip -j moraliteas.zip current_export/*
+#### butler push moraliteas.zip dendrobyte/moraliteas:web --userversion 0.0.1
+
 #### General enums as consts ####
 enum GameMode {MENU, ANIMATIC, OVERWORLD, BREWING, NARRATION}
 var CURRENT_GAMEMODE = GlobalState.GameMode.MENU

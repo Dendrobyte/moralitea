@@ -47,24 +47,16 @@ metadata/_edit_use_anchors_ = true
 [node name="DebugText" type="RichTextLabel" parent="Character/Control" unique_id=438323098]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.0031738281
-anchor_top = 0.47916666
-anchor_right = 0.0031738281
-anchor_bottom = 0.47916666
-offset_top = 790.0
-offset_right = 754.0324
-offset_bottom = 1120.8779
+anchor_top = 0.79907405
+anchor_bottom = 0.79907405
+offset_top = -42.0
+offset_right = 366.0
+grow_vertical = 0
 theme = SubResource("Theme_npiso")
 text = "Temp instructions, idk lol"
+fit_content = true
+autowrap_mode = 0
 metadata/_edit_use_anchors_ = true
-
-[node name="Label3D" type="Label3D" parent="Character" unique_id=2038332110]
-transform = Transform3D(0.47608224, 0.52252275, -0.70733005, 0.52252257, 0.47886854, 0.7054466, 0.70732987, -0.7054465, -0.045049116, 0.5001545, -0.49882317, 0)
-text = "Lavendar"
-
-[node name="Label3D" type="Label3D" parent="Character/Label3D" unique_id=629600921]
-transform = Transform3D(0.47608224, 0.52252275, -0.70733005, 0.52252257, 0.47886854, 0.7054466, 0.70732987, -0.7054465, -0.045049116, 0.5001545, -0.49882317, 0)
-text = "Lavendar"
 
 [node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=1981335446]
 transform = Transform3D(0.7870206, 0, 0, 0, -0.06539087, 0.7842994, 0, -0.7842994, -0.06539087, 4.012527, 4.042154, -0.46109948)

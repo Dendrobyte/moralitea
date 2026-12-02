@@ -29,7 +29,7 @@ corner_radius_bottom_left = 36
 
 [sub_resource type="Theme" id="Theme_c6i3y"]
 default_font = ExtResource("7_c6i3y")
-default_font_size = 32
+default_font_size = 28
 
 [sub_resource type="LabelSettings" id="LabelSettings_c2ibq"]
 font_size = 18
@@ -46,7 +46,6 @@ script = ExtResource("1_glv2v")
 narrative_controller = NodePath("NarrativeController")
 current_scene_type = "Brewing"
 scene_tscn_name = "brewing/brewing_base_scene"
-CURRENT_CHAPTER = 3
 metadata/_edit_horizontal_guides_ = [-94.0]
 metadata/_edit_vertical_guides_ = [960.0, 1651.0]
 metadata/_edit_group_ = true
@@ -72,9 +71,14 @@ offset_bottom = 40.0
 script = ExtResource("3_j4qnp")
 
 [node name="DialogueController" type="Control" parent="NarrativeController" unique_id=803034153]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 3801.0
+offset_bottom = 2125.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("2_lgr22")
 
 [node name="YarnDialogueRunner" type="Node" parent="NarrativeController/DialogueController" unique_id=1163534322]
@@ -85,16 +89,15 @@ metadata/_custom_type_script = "uid://flra500ihbix"
 [node name="CanvasLayer" type="CanvasLayer" parent="NarrativeController/DialogueController" unique_id=2035450275]
 
 [node name="LinePresenter" type="PanelContainer" parent="NarrativeController/DialogueController/CanvasLayer" unique_id=291845100 node_paths=PackedStringArray("text_label", "character_label", "character_container", "continue_indicator")]
-anchors_preset = 12
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 88.0
-offset_top = -304.0
-offset_right = -569.0
-offset_bottom = -70.0
-grow_horizontal = 2
-grow_vertical = 0
+anchors_preset = -1
+anchor_left = 0.058000002
+anchor_top = 0.73700005
+anchor_right = 0.92800003
+anchor_bottom = 0.91700006
+offset_left = 0.6399994
+offset_top = 0.039978027
+offset_right = -3.5200195
+offset_bottom = -0.3600464
 theme_override_styles/panel = SubResource("StyleBoxFlat_20pc6")
 script = ExtResource("5_wkp8b")
 text_label = NodePath("VBoxContainer/TextLabel")
@@ -122,6 +125,7 @@ text = "Continue..."
 label_settings = SubResource("LabelSettings_c2ibq")
 
 [node name="OptionsPresenter" type="PanelContainer" parent="NarrativeController/DialogueController/CanvasLayer" unique_id=1557240386 node_paths=PackedStringArray("options_container")]
+visible = false
 anchors_preset = 3
 anchor_left = 1.0
 anchor_top = 1.0
@@ -162,6 +166,7 @@ visible = false
 [node name="SubViewport" type="SubViewport" parent="NarrativeController/DialogueProjection/DialogueSprite3D" unique_id=589366333]
 
 [node name="DebugNarrativeMenu" type="Control" parent="NarrativeController" unique_id=468361810]
+visible = false
 anchors_preset = 0
 offset_left = 23.0
 offset_top = 14.0
