@@ -10,9 +10,9 @@ extends Control
 
 # Start of the game
 var intro_texts = [
-	"\nTwo years after leaving the Vanguard, you once again find yourself entering the Citadel.",
-	"\nFor over a year now, you've been aiding an Old Man run his tea shop. You've found a certain joy and peace in it.",
-	"\nThat is, until familiar signs of unrest and conspiracy begin to show themselves...",
+	"Two years after leaving the Vanguard, you once again find yourself entering the Citadel.",
+	"For over a year now, you've been aiding an Old Man run his tea shop. You've found a certain joy and peace in it.",
+	"That is, until familiar signs of unrest and conspiracy begin to show themselves...",
 ]
 
 # Shows after you serve all the characters on day one
@@ -38,6 +38,7 @@ var curr_text = 0
 
 # List of all the text nodes
 # Just doing concrete text counts for now
+@onready var text_list = $TextList
 @onready var text_node_1 = $TextList/One
 @onready var text_node_2 = $TextList/Two
 @onready var text_node_3 = $TextList/Three
@@ -47,10 +48,16 @@ var game_scene: GameScene
 var final_pref
 
 func _ready():
+	_set_font_sizes()
+	get_viewport().size_changed.connect(_set_font_sizes)
+
 	# TODO: I guess I have to pass in whatever one we're on manually, instead of using _ready()
 	text_node_1.text = all_texts[curr_text_arr_idx][0]
 	curr_text += 1
 	cont.hide()
+
+	text_node_2.text = ""
+	text_node_3.text = ""
 
 	if GlobalState.FORG_ENDING:
 		final_pref = "Forg"
@@ -90,3 +97,28 @@ func show_next_text_in_array(text_arr):
 
 		curr_text_arr_idx += 1
 	curr_text += 1
+
+func _set_font_sizes():
+	var viewport_size = get_viewport_rect()
+	var vp_x = viewport_size.size.x
+	var font_size = 72
+	var separation = 64
+
+	# Loosely using generic screen sizes
+	match vp_x:
+		_ when vp_x >= 3800:
+			font_size = 96
+			separation = 72
+		_ when vp_x >= 1900:
+			font_size = 72
+			separation = 64
+		_ when vp_x >= 1100:
+			font_size = 48
+			separation = 32
+		_ when vp_x >= 0:
+			font_size = 16
+			separation = 4
+	
+	theme.default_font_size = font_size
+	text_list.add_theme_constant_override("separation", separation)
+	cont.add_theme_font_size_override("font_size", font_size + int(font_size / 10.0))

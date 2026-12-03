@@ -5,7 +5,7 @@
 
 [sub_resource type="Theme" id="Theme_bkctf"]
 default_font = ExtResource("1_x11pd")
-default_font_size = 166
+default_font_size = 72
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x11pd"]
 bg_color = Color(0.00019336981, 0.05176253, 0.08066354, 1)
@@ -21,40 +21,49 @@ theme = SubResource("Theme_bkctf")
 script = ExtResource("1_bkctf")
 
 [node name="Panel" type="Panel" parent="." unique_id=1135588532]
-layout_mode = 0
-offset_left = -6.0
-offset_right = 3854.0
-offset_bottom = 2167.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_x11pd")
 
 [node name="TextList" type="VBoxContainer" parent="." unique_id=409506234]
 custom_minimum_size = Vector2(720, 1280)
 layout_mode = 1
-anchors_preset = 15
+anchors_preset = 10
 anchor_right = 1.0
-anchor_bottom = 1.0
-offset_right = 8.0
-offset_bottom = 10.0
+offset_left = 72.0
+offset_top = 90.0
+offset_right = -78.0
+offset_bottom = 1370.0
 grow_horizontal = 2
-grow_vertical = 2
+theme_override_constants/separation = 64
 
 [node name="One" type="Label" parent="TextList" unique_id=1304763389]
+custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
+text = "This is line one"
 horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="Two" type="Label" parent="TextList" unique_id=672365601]
+custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
+text = "This is line two"
 horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="Three" type="Label" parent="TextList" unique_id=14290202]
+custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
+text = "This is line three"
 horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="Cont" type="Label" parent="TextList" unique_id=374118145]
 layout_mode = 2
-theme_override_font_sizes/font_size = 104
+theme_override_font_sizes/font_size = 84
 text = "Continue..."
 horizontal_alignment = 2

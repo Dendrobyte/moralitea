@@ -58,7 +58,7 @@ func trigger_next_customer():
 		GlobalState.incr_current_chapter()
 		# Trigger next narrative screen
 		# Not the best but hopefully it works
-		if served_all_hurt_soldiers == true:
+		if GlobalState.CURRENT_CHAPTER == 2 && served_all_hurt_soldiers == true:
 			GlobalState.ARMY_ENDING = true
 		brewing_base.transition_to_narration_scene()
 		return

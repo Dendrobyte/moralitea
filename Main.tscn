@@ -44,17 +44,19 @@ default_font_size = 4
 [node name="Main" type="Node3D" unique_id=40555209 node_paths=PackedStringArray("narrative_controller")]
 script = ExtResource("1_glv2v")
 narrative_controller = NodePath("NarrativeController")
-current_scene_type = "Brewing"
-scene_tscn_name = "brewing/brewing_base_scene"
+current_scene_type = "Narration"
+scene_tscn_name = "narration/narration_base"
 metadata/_edit_horizontal_guides_ = [-94.0]
 metadata/_edit_vertical_guides_ = [960.0, 1651.0]
 metadata/_edit_group_ = true
 
 [node name="NarrativeController" type="Control" parent="." unique_id=1229687535 node_paths=PackedStringArray("dialogue_controller", "event_controller", "entity_controller", "inventory_controller", "dialogue_projection", "debug_menu", "game_scene")]
 layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("2_03owx")
 dialogue_controller = NodePath("DialogueController")
 event_controller = NodePath("EventController")
@@ -65,9 +67,13 @@ debug_menu = NodePath("DebugNarrativeMenu")
 game_scene = NodePath("../GameScene")
 
 [node name="TransitionWindow" type="Control" parent="NarrativeController" unique_id=1451263836]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("3_j4qnp")
 
 [node name="DialogueController" type="Control" parent="NarrativeController" unique_id=803034153]
@@ -75,8 +81,6 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 3801.0
-offset_bottom = 2125.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("2_lgr22")
