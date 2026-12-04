@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://dxb0v1ibc70vu" path="res://Character.tscn" id="2_wxdv6"]
 [ext_resource type="Script" uid="uid://528ess56idwm" path="res://overworld/overworld_camera.gd" id="3_13bsa"]
 [ext_resource type="PackedScene" uid="uid://bhco4vugkp486" path="res://assets/models/overworld/ch1_overworld.glb" id="4_errbn"]
+[ext_resource type="Script" uid="uid://bltxsvmctpyxg" path="res://overworld/environment_script.gd" id="4_f2kuj"]
 [ext_resource type="PackedScene" uid="uid://rnhvdrm6nr7" path="res://npc.tscn" id="9_ipeki"]
 [ext_resource type="Texture2D" uid="uid://cnt725o3haq2" path="res://assets/drawings/Bystander.png" id="10_13bsa"]
 [ext_resource type="Texture2D" uid="uid://drthm53m2pvud" path="res://assets/drawings/OldMan.png" id="10_ps3ke"]
@@ -36,6 +37,9 @@ volumetric_fog_detail_spread = 4.5471506
 
 [sub_resource type="CameraAttributesPhysical" id="CameraAttributesPhysical_5ou8s"]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_jw1kh"]
+size = Vector3(1.1970215, 0.69973755, 0.83148193)
+
 [node name="OverworldBase" type="Node3D" unique_id=2002152738]
 script = ExtResource("1_5ou8s")
 
@@ -48,15 +52,22 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -46.727394, 7.7783947, 3.6770
 speed = 20
 run_speed = 40
 
-[node name="Camera" type="Camera3D" parent="." unique_id=415505662 node_paths=PackedStringArray("character")]
+[node name="CameraAnimBody3D" type="AnimatableBody3D" parent="." unique_id=2113571100 node_paths=PackedStringArray("character")]
 transform = Transform3D(1, 0, 0, 0, 0.9716643, 0.23636502, 0, -0.23636502, 0.9716643, -46.685326, 11.565157, 10.067379)
-current = true
-fov = 68.2
 script = ExtResource("3_13bsa")
 character = NodePath("../Character")
 
+[node name="Camera" type="Camera3D" parent="CameraAnimBody3D" unique_id=415505662]
+current = true
+fov = 68.2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CameraAnimBody3D" unique_id=1526513346]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.033569336, 0.015489578, -0.084261894)
+shape = SubResource("BoxShape3D_jw1kh")
+
 [node name="Environment" type="Node3D" parent="." unique_id=1948100022]
 transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, -2.102295, 0)
+script = ExtResource("4_f2kuj")
 
 [node name="ch1_overworld" parent="Environment" unique_id=1766934862 instance=ExtResource("4_errbn")]
 
@@ -88,11 +99,11 @@ transform = Transform3D(-0.29999977, 0, -0.0003927206, 0, 0.3, 0, 0.0003927206, 
 texture = ExtResource("10_ps3ke")
 
 [node name="Forg" parent="NPCs" unique_id=977840974 instance=ExtResource("9_ipeki")]
-transform = Transform3D(0.29940873, -0.001908385, -0.018728932, 0.0018545944, 0.29999286, -0.00091943605, 0.018734334, 0.000801842, 0.29941338, 17.896832, 1.08109, -25.182316)
+transform = Transform3D(0.29940873, -0.0019083844, -0.018728932, 0.001854594, 0.29999286, -0.00091943605, 0.018734334, 0.0008018421, 0.29941338, 17.896832, 1.08109, -25.182316)
 texture = ExtResource("11_ps3ke")
 
 [node name="SadGuard" parent="NPCs" unique_id=853644851 instance=ExtResource("9_ipeki")]
-transform = Transform3D(0.26700443, -0.0010316297, -0.13677567, 0.0010381993, 0.29999813, -0.00023603025, 0.13677563, -0.0002632643, 0.2670063, -19.571377, 0.98270416, -6.364895)
+transform = Transform3D(0.26700443, -0.0010316295, -0.13677567, 0.001038199, 0.29999813, -0.00023603009, 0.13677563, -0.0002632643, 0.2670063, -19.571377, 0.98270416, -6.364895)
 visible = false
 texture = ExtResource("12_f2kuj")
 start_interactable = false

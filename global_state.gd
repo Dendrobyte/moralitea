@@ -1,6 +1,6 @@
 extends Node
 
-#### zip -j moraliteas.zip current_export/*
+#### zip -j moraliteas.zip build/current_export/*
 #### butler push moraliteas.zip dendrobyte/moraliteas:web --userversion 0.0.1
 
 #### General enums as consts ####
