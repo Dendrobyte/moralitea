@@ -47,6 +47,24 @@ var ROTATION_ANGLE = {
 
 const BASE_TILE_SIZE = 128
 
+var loading_state = false
+
+# TODO: Can effectively get away with saving current chapter and current scene and ccurrent level
+func save_state():
+	# Save chapter and scene to file
+	# Copying what I did with the debug menu effectively
+	pass
+
+# TODO: So in this, we set the global state vars which main then pulls from
+# SSUUUPPPPEEERRR detached but I'll take it
+func load_state():
+	loading_state = true
+	# Load from file
+	# Return this information in a dictionary form
+	# Transition to main -> that will call its _ready func
+	pass
+
+
 # THESE ARE UNUSED
 # Could just increment on what's last and whatever, so for now just using CURRENT_CHAPTER
 var OVERWORLD_DAY = 1 # i dont think this changes in the prototype

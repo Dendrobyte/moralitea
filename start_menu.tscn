@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://dkglurbiwsxl4"]
+
+[ext_resource type="FontFile" uid="uid://drkyymsqomrhx" path="res://assets/ui/Leander.ttf" id="1_jwbto"]
+
+[sub_resource type="Theme" id="Theme_654gu"]
+default_font = ExtResource("1_jwbto")
+default_font_size = 117
+
+[sub_resource type="Theme" id="Theme_jw1kh"]
+default_font = ExtResource("1_jwbto")
+default_font_size = 32
+
+[node name="StartMenu" type="Control" unique_id=2061238101]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1309720828]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1645365784]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="Title" type="RichTextLabel" parent="CenterContainer/VBoxContainer" unique_id=623914917]
+layout_mode = 2
+theme = SubResource("Theme_654gu")
+text = "Moraliteas"
+fit_content = true
+autowrap_mode = 0
+
+[node name="NewGame" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1245492339]
+layout_mode = 2
+theme = SubResource("Theme_jw1kh")
+text = "New Game"
+
+[node name="LoadGame" type="Button" parent="CenterContainer/VBoxContainer" unique_id=2070429791]
+layout_mode = 2
+theme = SubResource("Theme_jw1kh")
+text = "Load Game"

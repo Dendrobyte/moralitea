@@ -11,12 +11,19 @@ var game_scene: GameScene
 
 # Not really sure about the entry point yet, but for now we can launch into our narrative start / chapter 0
 func _ready():
-	var scene_to_load = load("res://" + scene_tscn_name + ".tscn").instantiate()
-	GlobalState.set_current_scene(current_scene_type) # TODO: See global state. We should use node name
-	GlobalState.CURRENT_CHAPTER = CURRENT_CHAPTER
-	GlobalState.BREWING_CHAPTER = CURRENT_CHAPTER
-	# TODO: Understand why we need to do call_deferred here
-	# TODO: Register the chapter's flags with the narrative controller
+	var scene_to_load
+	if GlobalState.loading_state:
+		# Figure out how to save which scene is loaded, i.e. when above we select the tscn name vs the scene type
+		# It changes to brewing, but not to narration etc. For the sake of learning, save narration as separate state
+		# TODO: Load the scene currently in the global state "scene name" variable or whatever, the rest is already set
+		pass
+	else: # pull from debug menu
+		scene_to_load = load("res://" + scene_tscn_name + ".tscn").instantiate()
+		GlobalState.set_current_scene(current_scene_type) # TODO: See global state. We should use node name
+		GlobalState.CURRENT_CHAPTER = CURRENT_CHAPTER
+		GlobalState.BREWING_CHAPTER = CURRENT_CHAPTER
+		# TODO: Understand why we need to do call_deferred here
+		# TODO: Register the chapter's flags with the narrative controller
 
 	game_scene = get_tree().root.get_node("Main").get_node("GameScene")
 	game_scene.add_child.call_deferred(scene_to_load)

@@ -128,7 +128,7 @@ func _yarn_command_trigger_animation(animation_name):
 # TODO: If/when we merge NPC and Entity, this enum can be moved elsewhere...
 # 		It kind of sucks that narrative controller is suddenly handling the interact change when dialogue may not be involved
 #		Or, we could always just add nodes for each of the items! lol
-enum EntityType { None, NPC, Item }
+enum EntityType {None, NPC, Item}
 func toggle_interact_button(value, interacted_entity_type = EntityType.None, entity_pos = null):
 	can_interact = value
 	entity_type = interacted_entity_type
@@ -140,7 +140,6 @@ func toggle_interact_button(value, interacted_entity_type = EntityType.None, ent
 
 ## Game Scene Comms ##
 # TODO: Will revisit this flow in the state design and whatnot
-# TODO: Trigger save
 # TODO: Fade out
 func transition_scenes(new_scene_path, scene_name):
 	# We want to trigger the fade in/out to/from black
@@ -150,5 +149,6 @@ func transition_scenes(new_scene_path, scene_name):
 	GlobalState.set_current_scene(scene_name) # Why is this here? It should be set when the scene finishes loading?
 	game_scene.unload_scene()
 	game_scene.load_scene(new_scene_path)
+	GlobalState.save_state()
 	# 3. Show text with button, etc.
-	# 4. Elsewhere, handle the buttone click to just queue_free the control node
+	# 4. Elsewhere, handle the button click to just queue_free the control node
