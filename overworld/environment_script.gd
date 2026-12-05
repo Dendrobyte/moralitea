@@ -10,19 +10,18 @@ func _ready() -> void:
 
 func add_area_3d_to_structure(node):
 	var area3d = Area3D.new()
-	node.add_child(area3d)
 	# TODO: Give the nodes to disappear a special child and I can use nodes with that instead of
 	# an inclusion list. Then I can also use that collider instead of a box shape
-	var collider_dupe = node.get_node("StaticBody3D/CollisionShape3D").duplicate()
-	area3d.add_child(collider_dupe)
-	area3d.scale = collider_dupe.scale
-
+	var area_collider = CollisionShape3D.new()
+	var collision_shape = BoxShape3D.new()
+	area_collider.shape = collision_shape
 	# area3d.global_position = node.global_position
-	# collider_dupe.global_position = node.global_position
-	collider_dupe.transform = Transform3D.IDENTITY
+	area3d.add_child(area_collider)
 
 	area3d.body_entered.connect(_structure_area_entered.bind(node))
 	area3d.body_exited.connect(_structure_area_exited.bind(node))
+
+	node.add_child(area3d)
 
 func _structure_area_entered(body_entered, node):
 	if body_entered.name == "CameraAnimBody3D":
