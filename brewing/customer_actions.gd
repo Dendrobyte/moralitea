@@ -33,7 +33,6 @@ var customers
 func _ready():
 	# TODO: Load the order of customers, this will be self sustaining and we'll run dialogue of the current name, etc.
 	var curr_brewing_chapter = GlobalState.CURRENT_CHAPTER
-	print("curr brewing chap: ", curr_brewing_chapter)
 	if curr_brewing_chapter == 3:
 		if GlobalState.WHICH_ENDING() == "Forg":
 			customers = GlobalState.BREWING_CHAPTER_CUSTOMER_ORDER[curr_brewing_chapter]
@@ -41,7 +40,6 @@ func _ready():
 			customers = GlobalState.BREWING_CHAPTER_CUSTOMER_ORDER[4]
 	else:
 		customers = GlobalState.BREWING_CHAPTER_CUSTOMER_ORDER[curr_brewing_chapter]
-	print("customers for this chap: ", customers)
 	hide()
 
 # This is a one-off anyway

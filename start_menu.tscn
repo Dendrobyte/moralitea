@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://dkglurbiwsxl4"]
 
+[ext_resource type="Script" uid="uid://d2u87ai2karjk" path="res://start_menu.gd" id="1_ia0g5"]
 [ext_resource type="FontFile" uid="uid://drkyymsqomrhx" path="res://assets/ui/Leander.ttf" id="1_jwbto"]
 
 [sub_resource type="Theme" id="Theme_654gu"]
@@ -17,6 +18,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_ia0g5")
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=1309720828]
 layout_mode = 1
@@ -46,3 +48,6 @@ text = "New Game"
 layout_mode = 2
 theme = SubResource("Theme_jw1kh")
 text = "Load Game"
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/NewGame" to="." method="_on_new_game_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/LoadGame" to="." method="_on_load_game_pressed"]

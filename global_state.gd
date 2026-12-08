@@ -52,7 +52,7 @@ var loading_state = false
 # TODO: Can effectively get away with saving current chapter and current scene and ccurrent level
 func save_state():
 	# Save chapter and scene to file
-	var save_file = FileAccess.open("user://savegame.save", FileAccess.WRITE)
+	var save_file = FileAccess.open("user://moraliteas.save", FileAccess.WRITE)
 	var state_to_save = {
 		"curr_chapter": CURRENT_CHAPTER,
 		"curr_scene": CURRENT_SCENE,
@@ -63,8 +63,7 @@ func save_state():
 	var state_as_str = JSON.stringify(state_to_save)
 	save_file.store_string(state_as_str)
 	save_file.close()
-	# Copying what I did with the debug menu effectively
-	pass
+	print("State saved to ", OS.get_user_data_dir())
 
 # SSUUUPPPPEEERRR detached but I'll take it
 var scene_map = {
@@ -73,14 +72,21 @@ var scene_map = {
 	"Narration": "res://narration/narration_base.tscn",
 }
 func load_state():
-	loading_state = true
+	if FileAccess.file_exists("user://moraliteas.save"):
+		loading_state = true
+		var save_file = FileAccess.open("user://moraliteas.save", FileAccess.READ)
+		print(save_file)
+		return true
+	else:
+		return false
 
 	# when loading scene, use map
 	# Load from file
 	# Return this information in a dictionary form
 	# Transition to main -> that will call its _ready func
-	pass
 
+func clear_save():
+	DirAccess.remove_absolute(ProjectSettings.globalize_path("user://moraliteas.save"))
 
 # THESE ARE UNUSED
 # Could just increment on what's last and whatever, so for now just using CURRENT_CHAPTER
