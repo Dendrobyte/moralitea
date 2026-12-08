@@ -39,6 +39,7 @@ func _ready():
 		else: # yikes but it works
 			customers = GlobalState.BREWING_CHAPTER_CUSTOMER_ORDER[4]
 	else:
+		print("curr brewing chap: ", curr_brewing_chapter)
 		customers = GlobalState.BREWING_CHAPTER_CUSTOMER_ORDER[curr_brewing_chapter]
 	hide()
 

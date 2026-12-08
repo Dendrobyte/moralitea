@@ -34,7 +34,7 @@ func set_current_scene(scene_name):
 	CURRENT_SCENE = scene_name
 
 #### High level variables for use across scenes ####
-var CURRENT_CHAPTER = 1
+var CURRENT_CHAPTER: int = 1
 func incr_current_chapter():
 	CURRENT_CHAPTER = CURRENT_CHAPTER + 1
 	if CURRENT_CHAPTER == 4:
@@ -56,6 +56,7 @@ func save_state():
 	var state_to_save = {
 		"curr_chapter": CURRENT_CHAPTER,
 		"curr_scene": CURRENT_SCENE,
+		"ending": WHICH_ENDING(),
 	}
 
 	# TODO: Make sure we're not just adding a bunch of lines at some point and it's overwriting the same line
@@ -75,15 +76,21 @@ func load_state():
 	if FileAccess.file_exists("user://moraliteas.save"):
 		loading_state = true
 		var save_file = FileAccess.open("user://moraliteas.save", FileAccess.READ)
-		print(save_file)
+		print(save_file.get_as_text())
+		var save_data = JSON.parse_string(save_file.get_as_text())
+		CURRENT_CHAPTER = save_data["curr_chapter"]
+		CURRENT_SCENE = save_data["curr_scene"]
+
+		# whatevah
+		var saved_ending = save_data["ending"]
+		if saved_ending == "Forg":
+			FORG_ENDING = true
+		if saved_ending == "Army":
+			ARMY_ENDING = true
+
 		return true
 	else:
 		return false
-
-	# when loading scene, use map
-	# Load from file
-	# Return this information in a dictionary form
-	# Transition to main -> that will call its _ready func
 
 func clear_save():
 	DirAccess.remove_absolute(ProjectSettings.globalize_path("user://moraliteas.save"))
@@ -91,7 +98,7 @@ func clear_save():
 # THESE ARE UNUSED
 # Could just increment on what's last and whatever, so for now just using CURRENT_CHAPTER
 var OVERWORLD_DAY = 1 # i dont think this changes in the prototype
-var BREWING_CHAPTER = 1 # this changes on the last "event" of brewing scene
+var BREWING_CHAPTER: int = 1 # this changes on the last "event" of brewing scene
 
 # The "metadata" is appended if present for different dialogues for the same char images
 var BREWING_CHAPTER_CUSTOMER_ORDER = {

@@ -94,6 +94,8 @@ func show_next_text_in_array(text_arr):
 		elif curr_text_arr_idx == 1 or curr_text_arr_idx == 2:
 			game_scene.transition_to_scene("res://brewing/brewing_base_scene.tscn")
 			GlobalState.set_current_scene("Brewing")
+		# This really should not be here. The above lines should use the generic transition function	
+		GlobalState.save_state()
 
 		curr_text_arr_idx += 1
 	curr_text += 1
