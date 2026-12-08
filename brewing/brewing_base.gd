@@ -142,10 +142,11 @@ func show_seal_ui(seal_match_name, callback_func):
 #		Should be combined on game state
 func transition_to_narration_scene():
 	var scene_path = "res://narration/narration_base.tscn"
-	var scene = load(scene_path)
-	var instance = scene.instantiate()
-	get_parent().add_child(instance) # gamescene.add_child(...)
-	queue_free()
+	narrative_controller.transition_scenes(scene_path, "Narration")
+	# var scene = load(scene_path)
+	# var instance = scene.instantiate()
+	# get_parent().add_child(instance) # gamescene.add_child(...)
+	# queue_free()
 
 # TODO: I think we should eventually move seal recognition into the UI, and have that handle
 # any sort of animation, etc. and just deal with the success externally

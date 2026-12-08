@@ -52,13 +52,30 @@ var loading_state = false
 # TODO: Can effectively get away with saving current chapter and current scene and ccurrent level
 func save_state():
 	# Save chapter and scene to file
+	var save_file = FileAccess.open("user://savegame.save", FileAccess.WRITE)
+	var state_to_save = {
+		"curr_chapter": CURRENT_CHAPTER,
+		"curr_scene": CURRENT_SCENE,
+	}
+
+	# TODO: Make sure we're not just adding a bunch of lines at some point and it's overwriting the same line
+	# I imagine the cursor would reset to 0 but didn't confirm in the docs
+	var state_as_str = JSON.stringify(state_to_save)
+	save_file.store_string(state_as_str)
+	save_file.close()
 	# Copying what I did with the debug menu effectively
 	pass
 
-# TODO: So in this, we set the global state vars which main then pulls from
 # SSUUUPPPPEEERRR detached but I'll take it
+var scene_map = {
+	"Overworld": "res://overworld/overworld_ch1.tscn",
+	"Brewing": "res://brewing/brewing_base_scene.tscn",
+	"Narration": "res://narration/narration_base.tscn",
+}
 func load_state():
 	loading_state = true
+
+	# when loading scene, use map
 	# Load from file
 	# Return this information in a dictionary form
 	# Transition to main -> that will call its _ready func
