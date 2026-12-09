@@ -1,13 +1,62 @@
+// Everything "3" is forg ending, "4" is army ending, "5" is empty ending
+// Remember this becomes local fame v global fame and no "real" loss, all about player perception
+// A player should technically feel bad either way, but
+// The consequence of the choice is theirs to choose effectively; what they are most okay with
+
+// FORG ENDINGS
 title: Brewing_Chapter3_OldMan3
 ---
 <<if $is_served == false>>
-    Old Man: This is old man forg ending text!
+    Old Man: When you strayed in here all this time ago, I never would have imagined you'd become so close to the people of this town.
+    Old Man: It makes me proud to know that you will continue carrying on my legacy of brewing.
+    Old Man: Give me the regular, today!
 <<elseif $is_served == true and $is_pref == true>>
-    Old Man: That's my pref!
+    Old Man: Reliable as ever, time to relax before I get to work.
 <<else>>
-    Old Man: That's not my pref!
+    Old Man: Quite frankly, I don't mind what you make me.
+    Old Man: You've adapted my methods well, and I wish I could be around long enough to see where you take them.
 <<endif>>
 ===
+
+title: Brewing_Chapter3_Mercenary3
+---
+<<if $is_served == false>>
+    Mercenary: I'm pretty baffled by what you did when it came down to it.
+    Mercenary: If there wasn't money involved, I'm not sure why you'd even do anything.
+    Mercenary: Got anything that'll help me kick off my next job? It'll be quite the trek.
+<<elseif $is_served == true and $is_pref == true>>
+    Mercenary: Ah that's the stuff, seems like the kind of thing a long-marching General would appreciate.
+<<else>>
+    Mercenary: Huh, not quite what I expected, but alright nonetheless.
+<<endif>>
+===
+
+title: Brewing_Chapter3_Forg3
+---
+<<if $is_served == false>>
+    Forg: MERK!!!!!!!!!!
+    Forg: They may not know me in the capital, but I feel like a hero here.
+    Forg: I wouldn't have been able to do it if not for you! Can I get the usual energy boost? My kid is boundless! Don't give him anything too energizing...
+<<elseif $is_served == true and $is_pref == true>>
+    Forg: You really never fail me :)
+<<else>>
+    Forg: Haha, is this your way of telling me to take it easy? I appreciate you speaking through your teas.
+<<endif>>
+===
+
+// TODO: Forg has a kid? Forg jr II?
+// I think some concrete reward that is surprising / nonexistent character would be nice.
+// The army equivalent would be thanked by the emperor.
+
+title: Brewing_Chapter3_CHARACTER3
+---
+<<if $is_served == false>>
+<<elseif $is_served == true and $is_pref == true>>
+<<else>>
+<<endif>>
+===
+
+// ARMY ENDINGS
 title: Brewing_Chapter3_OldMan4
 ---
 <<if $is_served == false>>
@@ -16,5 +65,34 @@ title: Brewing_Chapter3_OldMan4
     Old Man: That's my pref!
 <<else>>
     Old Man: That's not my pref!
+<<endif>>
+===
+
+title: Brewing_Chapter3_Mercenary4
+---
+<<if $is_served == false>>
+    Mercenary: I'm pretty baffled by what you did when it came down to it.
+    Mercenary: If there wasn't money involved, I'm not sure why you'd even do anything. You should definitely try to get some coin out of the General.
+    Mercenary: I'm helping some Sketchy Farmer get around and it's a bit questionable... but he pays wlel. Got anything to put me at ease?
+<<elseif $is_served == true and $is_pref == true>>
+    Mercenary: Ah that's the stuff, can't quite give me a sense of morals though.
+<<else>>
+    Mercenary: Huh, not quite what I expected. Guess I'll trudge on with a blind eye as I always do.
+<<endif>>
+===
+
+// TODO: If time to kill, one more character like the emperor or something but he gets your name wrong or whatever
+
+// EMPTY ENDING
+// TODO: Would be interesting to have a 1 minute timer to serve here and have a hidden dialogue option
+title: Brewing_Chapter3_OldMan5
+---
+<<if $is_served == false>>
+    Old Man: I'll take a green tea...
+    Old Man: Action is frequently better than inaction, kid.
+<<elseif $is_served == true and $is_pref == true>>
+    Old Man: Thanks.
+<<else>>
+    Old Man: ... at least you made a choice
 <<endif>>
 ===

@@ -64,7 +64,11 @@ func _ready():
 	_set_font_sizes()
 	get_viewport().size_changed.connect(_set_font_sizes)
 
-	# TODO: I guess I have to pass in whatever one we're on manually, instead of using _ready()
+	if GlobalState.CURRENT_CHAPTER == 4:
+		get_tree().quit(0)
+		# TODO: End screen needs to be handled since we don't have it in the texts array
+		return
+
 	text_node_1.text = all_texts[curr_text_arr_idx][0]
 	curr_text += 1
 	cont.hide()
@@ -90,6 +94,10 @@ func _input(event):
 # NOTE: I hate this. Obviously. But here we are
 func show_next_text_in_array(text_arr):
 	if curr_text_arr_idx == 3: # no array of texts for this, trigger end screen and just show result uniquely or something
+		# TODO: Prior to making the overworld transition return, just transition to a "GAME OVER" screen
+		print("game ovah")
+		print(get_tree().get_class())
+		get_tree().quit(0)
 		pass
 	elif curr_text_arr_idx == 2: # chapter 3 we need to "update" the text_arr to be the correct ending
 		var ending = GlobalState.WHICH_ENDING()

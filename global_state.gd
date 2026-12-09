@@ -37,9 +37,7 @@ func set_current_scene(scene_name):
 var CURRENT_CHAPTER: int = 1
 func incr_current_chapter():
 	CURRENT_CHAPTER = CURRENT_CHAPTER + 1
-	if CURRENT_CHAPTER == 4:
-		print("No such thing as chapter 4, forced exit... via crash")
-		get_tree().root.quit() # yes this just crashes the game lol
+
 var ROTATION_ANGLE = {
 	GlobalState.GameMode.OVERWORLD: 0,
 	GlobalState.GameMode.BREWING: 0,
@@ -101,6 +99,7 @@ var OVERWORLD_DAY = 1 # i dont think this changes in the prototype
 var BREWING_CHAPTER: int = 1 # this changes on the last "event" of brewing scene
 
 # The "metadata" is appended if present for different dialogues for the same char images
+# TODO (one day): pref list an array depending on tea qualities
 var BREWING_CHAPTER_CUSTOMER_ORDER = {
 	1: [
 		{"name": "OldMan", "pref": TEA_TYPES.BULLET_GREEN},
@@ -123,11 +122,17 @@ var BREWING_CHAPTER_CUSTOMER_ORDER = {
 		# have the sketchy farmer come by, say something about choices mattering
 		], # and so on for day 2
 	3: [ # this is 3 and forg ending, all need the 3 metadata
-		{"name": "OldMan", "pref": TEA_TYPES.ENGLISH_BREAKFAST, "metadata": 3}
-		],
+		{"name": "OldMan", "pref": TEA_TYPES.BULLET_GREEN},
+		{"name": "Mercenary", "pref": TEA_TYPES.OOLONG},
+		{"name": "Forg", "pref": TEA_TYPES.BULLET_GREEN},
+		].map(func(serve: Dictionary) -> Dictionary: return serve.merged({"metadata": 3})),
 	4: [ # this is 3 and army ending (conditional in the customer actions), all need the 4 metadata
-		{"name": "OldMan", "pref": TEA_TYPES.ENGLISH_BREAKFAST, "metadata": 4}
-	]
+		{"name": "OldMan", "pref": TEA_TYPES.ENGLISH_BREAKFAST},
+		{"name": "Mercenary", "pref": TEA_TYPES.LAVENDER_MINT},
+		].map(func(serve: Dictionary) -> Dictionary: return serve.merged({"metadata": 4})),
+	5: [ # this is 5 and empty ending
+		{"name": "OldMan", "pref": TEA_TYPES.BULLET_GREEN},
+		].map(func(serve: Dictionary) -> Dictionary: return serve.merged({"metadata": 5})),
 }
 
 # "Now whenever we run any scene in the project, this script will always be loaded."

@@ -36,8 +36,10 @@ func _ready():
 	if curr_brewing_chapter == 3:
 		if GlobalState.WHICH_ENDING() == "Forg":
 			customers = GlobalState.BREWING_CHAPTER_CUSTOMER_ORDER[curr_brewing_chapter]
-		else: # yikes but it works
+		elif GlobalState.WHICH_ENDING() == "Army":
 			customers = GlobalState.BREWING_CHAPTER_CUSTOMER_ORDER[4]
+		else: # yikes but it should work
+			customers = GlobalState.BREWING_CHAPTER_CUSTOMER_ORDER[5]
 	else:
 		customers = GlobalState.BREWING_CHAPTER_CUSTOMER_ORDER[curr_brewing_chapter]
 	hide()
