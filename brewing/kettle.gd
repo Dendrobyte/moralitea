@@ -60,7 +60,7 @@ func interact(player_node):
 		player_node.set_held_item(self)
 		reparent(player_node)
 		set_transparent(true)
-		return "Picked up the kettle!"
+		return "Click on an empty cup with kettle in hand to fill it"
 	else:
 		return "Unhandled kettle interaction"
 
@@ -86,7 +86,7 @@ func show_pour_animation():
 	pour_tween = create_tween()
 	# TODO: This can be cut off and resets to the not-actually-original rotation
 	var original_rotation = rotation
-	var pour_rotation = Vector3(rotation.x+deg_to_rad(-45), rotation.y, rotation.z)
+	var pour_rotation = Vector3(rotation.x + deg_to_rad(-45), rotation.y, rotation.z)
 	pour_tween.tween_property(self, "rotation", pour_rotation, 0.3)
 	pour_tween.tween_interval(0.5)
 	pour_tween.tween_property(self, "rotation", original_rotation, 0.3)

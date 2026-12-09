@@ -64,7 +64,7 @@ func interact(player_node):
 			if tea_prep_ref != null:
 				tea_prep_ref.free_snap_point(name)
 				tea_prep_ref = null
-			return "Picked up " + name + " of type: " + GlobalState.get_tea_type_str(tea_type)
+			return "Put an empty cup to the right of the wooden tray as you brew it"
 	elif player_node.get_held_item_name() == "teabag":
 		if not has_teabag:
 			if tea_prep_ref != null:

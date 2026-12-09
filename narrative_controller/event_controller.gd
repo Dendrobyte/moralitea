@@ -155,7 +155,6 @@ func start_animation(animation_name, character_ref):
 
 	var events = animations[animation_name]
 	for event in events:
-		print("Running event: ", event)
 		if event.type == EVENT_TYPE.Animation:
 			# NOTE: Do I have to create a tween each time? Feels weird, but might be because dialogue cuts between
 			tween = create_tween()

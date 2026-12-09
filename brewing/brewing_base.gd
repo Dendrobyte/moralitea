@@ -124,8 +124,6 @@ func _ready():
 func change_debug_text(new_text):
 	get_node("Character").debug_text_label.text = new_text
 
-# I don't mind this here, but the setup is flawed
-# Something better will evolve
 # TODO: For the refactor, this little setup should have its own API/script
 #		Trusting this single callback func variable is... weird
 var seal_match: String = "" # Name of seal to be matched
@@ -148,10 +146,6 @@ func transition_to_narration_scene():
 	# get_parent().add_child(instance) # gamescene.add_child(...)
 	# queue_free()
 
-# TODO: I think we should eventually move seal recognition into the UI, and have that handle
-# any sort of animation, etc. and just deal with the success externally
-# Probably easier to retry any sort of "failed" seals instead of opening over and over
-# Literally just "if match, close_window() and overlay_hidden()"
 func _seal_drawing_complete(seal_name):
 	if seal_name == seal_match:
 		seal_callback_func.call()
@@ -172,7 +166,6 @@ func trigger_character_dialogue(character_name, is_served, cup_tea_type, pref_te
 	# A customer cannot go "unserved"
 	var curr_chapter_str = "Chapter" + str(GlobalState.CURRENT_CHAPTER)
 
-	print("Triggering dialogue, metadata is: ", metadata)
 	if metadata != 0:
 		character_name = character_name + str(metadata)
 

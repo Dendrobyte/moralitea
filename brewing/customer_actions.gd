@@ -39,7 +39,6 @@ func _ready():
 		else: # yikes but it works
 			customers = GlobalState.BREWING_CHAPTER_CUSTOMER_ORDER[4]
 	else:
-		print("curr brewing chap: ", curr_brewing_chapter)
 		customers = GlobalState.BREWING_CHAPTER_CUSTOMER_ORDER[curr_brewing_chapter]
 	hide()
 
@@ -54,11 +53,12 @@ func trigger_next_customer():
 		return
 	curr_char_idx += 1
 	if curr_char_idx > len(customers) - 1:
-		GlobalState.incr_current_chapter()
 		# Trigger next narrative screen
 		# Not the best but hopefully it works
 		if GlobalState.CURRENT_CHAPTER == 2 && served_all_hurt_soldiers == true:
 			GlobalState.ARMY_ENDING = true
+
+		GlobalState.incr_current_chapter()
 		brewing_base.transition_to_narration_scene()
 		return
 	curr_char_being_served = true

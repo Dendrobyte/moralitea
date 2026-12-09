@@ -26,6 +26,7 @@ title: Brewing_Chapter2_General
 ---
 <<if $is_served == false>>
     General: It's been years, Tea Seller... I hope you take it upon yourself to do the right thing and aid the soldiers that come through here.
+    General: As for me, I'll take my usual Oolong Tea
 <<elseif $is_served == true and $is_pref == true>>
     General: Thank you, once again!
     General: Should you prove to be an important aid to our soldiers, the military will surely reward you after our decisive victory, Tea Seller.
@@ -71,7 +72,7 @@ title: Brewing_Chapter2_SoldierHurt2
 title: Brewing_Chapter2_SoldierFine2
 ---
 <<if $is_served == false>>
-    Soldier: I've been on a roll today but feel rather tired, give me something to last a longer time on the battlefield!
+    Soldier: I've been on a roll today but feel rather tired, give me something to last a longer time on the battlefield! Whatever the General likes works for me!
 <<elseif $is_served == true and $is_pref == true>>
     Soldier: This is the stuff! The General knows his tea
 <<else>>

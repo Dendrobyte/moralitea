@@ -119,7 +119,7 @@ var BREWING_CHAPTER_CUSTOMER_ORDER = {
 		{"name": "SoldierFine", "pref": TEA_TYPES.OOLONG, "metadata": 2},
 		{"name": "SoldierHurt", "pref": TEA_TYPES.WHITE, "metadata": 3},
 		{"name": "Forg", "pref": TEA_TYPES.WHITE},
-		{"name": "SketchyFarmer", "pref": TEA_TYPES.ENGLISH_BREAKFAST},
+		{"name": "SketchyFarmer", "pref": TEA_TYPES.LEMON_GINGER},
 		# have the sketchy farmer come by, say something about choices mattering
 		], # and so on for day 2
 	3: [ # this is 3 and forg ending, all need the 3 metadata

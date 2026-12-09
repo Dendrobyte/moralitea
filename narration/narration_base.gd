@@ -17,20 +17,33 @@ var intro_texts = [
 
 # Shows after you serve all the characters on day one
 var end_of_day_one_serving_texts = [
-	"\nYou have found a flow in serving tea to the various townsfolk, and word of your teas' utility spreads.",
-	"\nAs the demons gain ground, the plants necessary for important tea are sparse and your town is at the edge of a frontier battle.",
-	"\nYou must continue as a resident of the village, yet a person of your nation too.",
+	"You have found a flow in serving tea to the various townsfolk, and word of your teas' utility spreads.",
+	"As the demons gain ground, the plants necessary for important tea are sparse and your town is at the edge of a frontier battle.",
+	"You must continue as a resident of the village, yet a person of your nation too.",
 ]
 
 # Will need to have another one of these, showing alternate endings
 var ending_texts = [
-	"\n1",
-	"\n2",
-	"\nFinal pref was: " + GlobalState.WHICH_ENDING(),
+	"You failed to listen and ended up helping neither Forg nor the army.",
+	"Was it ambivalence? A paralyzation of choice? Inaction has consequences just as actions themselves do",
+	"You can try again if you are unhappy with your choice, or move on accepting the consequences of your inaction",
 ]
 
 # Effectively an iterator?
 var all_texts = [intro_texts, end_of_day_one_serving_texts, ending_texts]
+var ending_text_arrs = {
+	"Forg": [
+		"You chose to heal Forg's injured leg for his messenger duties.",
+		"The army has lost a critical battle on the northern frontier, but Forg's duty helped save the village.",
+		"You were never conscripted so you are not a traitor, but the nation knows never to trust you again.",
+	],
+	"Army": [
+		"You chose to heal all of the wounded soldiers.",
+		"The General has bestowed upon you a medal of valor and sponsors your tea shop after winning a critical battle.",
+		"However, the townspeople tend to avoid you. Knowing their loss, you are left only to understand.",
+	], # TODO: Overworld again
+	"": ending_texts, # is this going to have anything?
+}
 @onready var curr_text_arr_idx = GlobalState.CURRENT_CHAPTER - 1
 
 # Tracks index of the texts array we're in
@@ -76,6 +89,12 @@ func _input(event):
 # Then for that we can switch to ending or whatever
 # NOTE: I hate this. Obviously. But here we are
 func show_next_text_in_array(text_arr):
+	if curr_text_arr_idx == 3: # no array of texts for this, trigger end screen and just show result uniquely or something
+		pass
+	elif curr_text_arr_idx == 2: # chapter 3 we need to "update" the text_arr to be the correct ending
+		var ending = GlobalState.WHICH_ENDING()
+		text_arr = ending_text_arrs[ending]
+
 	if curr_text == 1:
 		text_node_2.text = text_arr[1]
 	if curr_text == 2:

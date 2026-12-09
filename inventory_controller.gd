@@ -41,17 +41,17 @@ var num_to_info = {
 		{"type": TEA_TYPES.BULLET_GREEN, "quantity": 2},
 		{"type": TEA_TYPES.LAVENDER_MINT, "quantity": 27},
 		{"type": TEA_TYPES.OOLONG, "quantity": 2},
-		{"type": TEA_TYPES.WHITE, "quantity": 3}, # one must be saved for forg for the choice
+		{"type": TEA_TYPES.WHITE, "quantity": 3}, # one must be saved for forg for the choice, three wounded soldiers appear
 		{"type": TEA_TYPES.LEMON_GINGER, "quantity": 1},
 		{"type": TEA_TYPES.ENGLISH_BREAKFAST, "quantity": 1},
 		],
-	3: [
-		{"type": TEA_TYPES.BULLET_GREEN, "quantity": 0},
-		{"type": TEA_TYPES.LAVENDER_MINT, "quantity": 0},
-		{"type": TEA_TYPES.OOLONG, "quantity": 0},
-		{"type": TEA_TYPES.WHITE, "quantity": 0}, # one must be saved for forg for the choice
-		{"type": TEA_TYPES.LEMON_GINGER, "quantity": 0},
-		{"type": TEA_TYPES.ENGLISH_BREAKFAST, "quantity": 0},
+	3: [ # TODO: Creating alternatives for the different endings
+		{"type": TEA_TYPES.BULLET_GREEN, "quantity": 12},
+		{"type": TEA_TYPES.LAVENDER_MINT, "quantity": 4},
+		{"type": TEA_TYPES.OOLONG, "quantity": 2},
+		{"type": TEA_TYPES.WHITE, "quantity": 19},
+		{"type": TEA_TYPES.LEMON_GINGER, "quantity": 14},
+		{"type": TEA_TYPES.ENGLISH_BREAKFAST, "quantity": 7},
 		],
 }
 
