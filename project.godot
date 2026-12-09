@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="teas-otk"
-run/main_scene="uid://m3t7cwmjnyjf"
+run/main_scene="uid://dkglurbiwsxl4"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 boot_splash/image="uid://b5rdduiapubs5"
 config/icon="uid://c85aoy1balt41"

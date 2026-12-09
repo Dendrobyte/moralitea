@@ -44,21 +44,20 @@ theme_override_constants/separation = 64
 [node name="One" type="Label" parent="TextList" unique_id=1304763389]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-text = "This is line one"
+text = "Game Over :)"
 horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="Two" type="Label" parent="TextList" unique_id=672365601]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-text = "This is line two"
 horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="Three" type="Label" parent="TextList" unique_id=14290202]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-text = "This is line three"
+text = "I'll put some more something here at some point"
 horizontal_alignment = 1
 autowrap_mode = 2
 
