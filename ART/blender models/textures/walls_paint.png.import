@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cuvegkog8ptyv"
 path.s3tc="res://.godot/imported/walls_paint.png-02169cca62fe4d0eb735198a9f49717e.s3tc.ctex"
+path.etc2="res://.godot/imported/walls_paint.png-02169cca62fe4d0eb735198a9f49717e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={}
@@ -13,7 +14,7 @@ generator_parameters={}
 [deps]
 
 source_file="res://ART/blender models/textures/walls_paint.png"
-dest_files=["res://.godot/imported/walls_paint.png-02169cca62fe4d0eb735198a9f49717e.s3tc.ctex"]
+dest_files=["res://.godot/imported/walls_paint.png-02169cca62fe4d0eb735198a9f49717e.s3tc.ctex", "res://.godot/imported/walls_paint.png-02169cca62fe4d0eb735198a9f49717e.etc2.ctex"]
 
 [params]
 

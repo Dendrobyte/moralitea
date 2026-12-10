@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c4gmlwagq4lps"
 path.s3tc="res://.godot/imported/NPC_NoTexture.png-17de0e3bd1e83826a81a8374950b7fd7.s3tc.ctex"
+path.etc2="res://.godot/imported/NPC_NoTexture.png-17de0e3bd1e83826a81a8374950b7fd7.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/drawings/NPC_NoTexture.png"
-dest_files=["res://.godot/imported/NPC_NoTexture.png-17de0e3bd1e83826a81a8374950b7fd7.s3tc.ctex"]
+dest_files=["res://.godot/imported/NPC_NoTexture.png-17de0e3bd1e83826a81a8374950b7fd7.s3tc.ctex", "res://.godot/imported/NPC_NoTexture.png-17de0e3bd1e83826a81a8374950b7fd7.etc2.ctex"]
 
 [params]
 

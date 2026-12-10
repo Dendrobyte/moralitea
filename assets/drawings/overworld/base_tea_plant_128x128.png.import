@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c4oypf7c134xg"
 path.s3tc="res://.godot/imported/base_tea_plant_128x128.png-726433bead2580ae1917e12efd86df3d.s3tc.ctex"
+path.etc2="res://.godot/imported/base_tea_plant_128x128.png-726433bead2580ae1917e12efd86df3d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/drawings/overworld/base_tea_plant_128x128.png"
-dest_files=["res://.godot/imported/base_tea_plant_128x128.png-726433bead2580ae1917e12efd86df3d.s3tc.ctex"]
+dest_files=["res://.godot/imported/base_tea_plant_128x128.png-726433bead2580ae1917e12efd86df3d.s3tc.ctex", "res://.godot/imported/base_tea_plant_128x128.png-726433bead2580ae1917e12efd86df3d.etc2.ctex"]
 
 [params]
 

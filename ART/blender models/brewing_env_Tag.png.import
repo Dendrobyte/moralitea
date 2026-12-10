@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cdokq0q7jhwic"
 path.s3tc="res://.godot/imported/brewing_env_Tag.png-b69d322e9db8cdb5928b9a0c1ea2b7a9.s3tc.ctex"
+path.etc2="res://.godot/imported/brewing_env_Tag.png-b69d322e9db8cdb5928b9a0c1ea2b7a9.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://ART/blender models/brewing_env_Tag.png"
-dest_files=["res://.godot/imported/brewing_env_Tag.png-b69d322e9db8cdb5928b9a0c1ea2b7a9.s3tc.ctex"]
+dest_files=["res://.godot/imported/brewing_env_Tag.png-b69d322e9db8cdb5928b9a0c1ea2b7a9.s3tc.ctex", "res://.godot/imported/brewing_env_Tag.png-b69d322e9db8cdb5928b9a0c1ea2b7a9.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b22qj8juc6qke"
 path.s3tc="res://.godot/imported/kettle_paint.png-46ecee62ed86e148b59d0ee853d4b93d.s3tc.ctex"
+path.etc2="res://.godot/imported/kettle_paint.png-46ecee62ed86e148b59d0ee853d4b93d.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://ART/blender models/textures/kettle_paint.png"
-dest_files=["res://.godot/imported/kettle_paint.png-46ecee62ed86e148b59d0ee853d4b93d.s3tc.ctex"]
+dest_files=["res://.godot/imported/kettle_paint.png-46ecee62ed86e148b59d0ee853d4b93d.s3tc.ctex", "res://.godot/imported/kettle_paint.png-46ecee62ed86e148b59d0ee853d4b93d.etc2.ctex"]
 
 [params]
 

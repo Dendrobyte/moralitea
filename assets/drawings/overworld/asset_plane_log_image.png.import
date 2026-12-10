@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://buw2saqgq1ucd"
 path.s3tc="res://.godot/imported/asset_plane_log_image.png-e4d9eb77ffef16d77f79ce28e30c49c5.s3tc.ctex"
+path.etc2="res://.godot/imported/asset_plane_log_image.png-e4d9eb77ffef16d77f79ce28e30c49c5.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/drawings/overworld/asset_plane_log_image.png"
-dest_files=["res://.godot/imported/asset_plane_log_image.png-e4d9eb77ffef16d77f79ce28e30c49c5.s3tc.ctex"]
+dest_files=["res://.godot/imported/asset_plane_log_image.png-e4d9eb77ffef16d77f79ce28e30c49c5.s3tc.ctex", "res://.godot/imported/asset_plane_log_image.png-e4d9eb77ffef16d77f79ce28e30c49c5.etc2.ctex"]
 
 [params]
 

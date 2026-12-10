@@ -55,13 +55,13 @@ title: Overworld_CitadelGuard
 // TODO: Branching dialogue options, maybe?
 <<if $checked_for_permit == false && $talked_to_old_man == false && $talked_to_sad_guard == false>>
   Citadel Guard: Permit, please...
-    -> Uhhhh...
+  -> Uhhhh...
   Citadel Guard: *sigh* Come on, $name, you know the drill. I can't let you in, sorry.
   <<set $checked_for_permit to true>>
 <<elseif $checked_for_permit == true && $talked_to_old_man == false && $talked_to_sad_guard == false>>
   // TODO: Shuffle responses or something
   Citadel Guard: Still no permit? No entry. I don't make the rules
-    -> Come on, you've seen me come in!
+  -> Come on, you've seen me come in!
   Citadel Guard: I don't make the rules, and I'd rather not put my job on the line
 <<elseif $talked_to_sad_guard == true>>
   Citadel Guard: I'm on my break, go bother Andy
@@ -78,13 +78,13 @@ title: Overworld_SadGuard
 <<if $talked_to_sad_guard == false>>
   You approach Andy, a sad looking guard looking wistfully looks off into the distance, in an old looking uniform.
   Sad Guard: *sigh*
-    -> Watcha eating?
-    -> You appear lost in thought...
+  -> Watcha eating?
+  -> You appear lost in thought...
   Sad Guard: Ah, it's nothing... just...
   Sad Guard: Today, we've turned away the most people today in a while, and it hurts every time.
   Sad Guard: We were supposed to be the peace! The safe haven! We're built off of visitors and yet... we have to allow only those with proper permits?
-    -> At the end of the day, you're just doing your job
-    -> Yea that sucks, at least your heart's in the right place
+  -> At the end of the day, you're just doing your job
+  -> Yea that sucks, at least your heart's in the right place
   Happy Guard: I suppose there's that. Though maybe I can figure something out...
   Happy Guard: Anyway, I guess that's my break.
   <<set $talked_to_sad_guard to true>>
@@ -108,14 +108,14 @@ Old Man: Ah, {$name}! Good to see you back, let's head on in, you can help me se
 title: Overworld_OldManCitadelEnter
 ---
 <<if $talked_to_old_man == true>>
-Old Man: Ah, there you are young fellow! I was wondering where my hired help had gone off to
-Old Man: Good day sir, you can see my open second designation for helpers on the bottom right.
-Citadel Guard: Hmm... looks good then, carry on.
-Citadel Guard: Make sure to stick with your employer next time.
+  Old Man: Ah, there you are young fellow! I was wondering where my hired help had gone off to
+  Old Man: Good day sir, you can see my open second designation for helpers on the bottom right.
+  Citadel Guard: Hmm... looks good then, carry on.
+  Citadel Guard: Make sure to stick with your employer next time.
 <<elseif $talked_to_sad_guard == true>>
-Old Man: If you'd be willing to help an old man carry some boxes, I have a secondary designation here!
-Old Man: One of my strings broke...
-// He doesn't even look at the permit
-Sad Guard: That works for me! Carry on- oh! and thanks for the chat. Maybe this kind of thing will help out
+  Old Man: If you'd be willing to help an old man carry some boxes, I have a secondary designation here!
+  Old Man: One of my strings broke...
+  // He doesn't even look at the permit
+  Sad Guard: That works for me! Carry on- oh! and thanks for the chat. Maybe this kind of thing will help out
 <<endif>>
 ===

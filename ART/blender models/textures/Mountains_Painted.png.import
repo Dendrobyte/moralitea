@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b26x4vfbwok5y"
 path.s3tc="res://.godot/imported/Mountains_Painted.png-d04fbb1637c94ebd43a99c6767e76a2e.s3tc.ctex"
+path.etc2="res://.godot/imported/Mountains_Painted.png-d04fbb1637c94ebd43a99c6767e76a2e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={}
@@ -13,7 +14,7 @@ generator_parameters={}
 [deps]
 
 source_file="res://ART/blender models/textures/Mountains_Painted.png"
-dest_files=["res://.godot/imported/Mountains_Painted.png-d04fbb1637c94ebd43a99c6767e76a2e.s3tc.ctex"]
+dest_files=["res://.godot/imported/Mountains_Painted.png-d04fbb1637c94ebd43a99c6767e76a2e.s3tc.ctex", "res://.godot/imported/Mountains_Painted.png-d04fbb1637c94ebd43a99c6767e76a2e.etc2.ctex"]
 
 [params]
 

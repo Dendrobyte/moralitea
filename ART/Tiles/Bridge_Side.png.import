@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bq3ihcj40nk4b"
 path.s3tc="res://.godot/imported/Bridge_Side.png-9dbd54c9760a71aad11212a51b650195.s3tc.ctex"
+path.etc2="res://.godot/imported/Bridge_Side.png-9dbd54c9760a71aad11212a51b650195.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://ART/Tiles/Bridge_Side.png"
-dest_files=["res://.godot/imported/Bridge_Side.png-9dbd54c9760a71aad11212a51b650195.s3tc.ctex"]
+dest_files=["res://.godot/imported/Bridge_Side.png-9dbd54c9760a71aad11212a51b650195.s3tc.ctex", "res://.godot/imported/Bridge_Side.png-9dbd54c9760a71aad11212a51b650195.etc2.ctex"]
 
 [params]
 

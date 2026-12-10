@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://byevew7i3q486"
 path.s3tc="res://.godot/imported/base_tile_128x128.png-00c76adbbf3b834e5033f1ee875445f3.s3tc.ctex"
+path.etc2="res://.godot/imported/base_tile_128x128.png-00c76adbbf3b834e5033f1ee875445f3.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/drawings/overworld/base_tile_128x128.png"
-dest_files=["res://.godot/imported/base_tile_128x128.png-00c76adbbf3b834e5033f1ee875445f3.s3tc.ctex"]
+dest_files=["res://.godot/imported/base_tile_128x128.png-00c76adbbf3b834e5033f1ee875445f3.s3tc.ctex", "res://.godot/imported/base_tile_128x128.png-00c76adbbf3b834e5033f1ee875445f3.etc2.ctex"]
 
 [params]
 

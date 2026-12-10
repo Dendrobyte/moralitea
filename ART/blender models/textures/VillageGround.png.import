@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://d4a41vbfdd41"
 path.s3tc="res://.godot/imported/VillageGround.png-de7d95cb99b029d9fd6afa87251c3d56.s3tc.ctex"
+path.etc2="res://.godot/imported/VillageGround.png-de7d95cb99b029d9fd6afa87251c3d56.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={}
@@ -13,7 +14,7 @@ generator_parameters={}
 [deps]
 
 source_file="res://ART/blender models/textures/VillageGround.png"
-dest_files=["res://.godot/imported/VillageGround.png-de7d95cb99b029d9fd6afa87251c3d56.s3tc.ctex"]
+dest_files=["res://.godot/imported/VillageGround.png-de7d95cb99b029d9fd6afa87251c3d56.s3tc.ctex", "res://.godot/imported/VillageGround.png-de7d95cb99b029d9fd6afa87251c3d56.etc2.ctex"]
 
 [params]
 

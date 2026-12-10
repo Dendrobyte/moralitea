@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://d0mmhteoyl728"
 path.s3tc="res://.godot/imported/ch1_overworld_env_iter1_Land.png-a979714fab1571b597686ad8b7b2acc8.s3tc.ctex"
+path.etc2="res://.godot/imported/ch1_overworld_env_iter1_Land.png-a979714fab1571b597686ad8b7b2acc8.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/overworld/ch1_overworld_env_iter1_Land.png"
-dest_files=["res://.godot/imported/ch1_overworld_env_iter1_Land.png-a979714fab1571b597686ad8b7b2acc8.s3tc.ctex"]
+dest_files=["res://.godot/imported/ch1_overworld_env_iter1_Land.png-a979714fab1571b597686ad8b7b2acc8.s3tc.ctex", "res://.godot/imported/ch1_overworld_env_iter1_Land.png-a979714fab1571b597686ad8b7b2acc8.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c0caeneoodnyh"
 path.s3tc="res://.godot/imported/torch.png-4c7f69d60941e719cc973e74fe8c2afd.s3tc.ctex"
+path.etc2="res://.godot/imported/torch.png-4c7f69d60941e719cc973e74fe8c2afd.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://ART/model textures/torch.png"
-dest_files=["res://.godot/imported/torch.png-4c7f69d60941e719cc973e74fe8c2afd.s3tc.ctex"]
+dest_files=["res://.godot/imported/torch.png-4c7f69d60941e719cc973e74fe8c2afd.s3tc.ctex", "res://.godot/imported/torch.png-4c7f69d60941e719cc973e74fe8c2afd.etc2.ctex"]
 
 [params]
 

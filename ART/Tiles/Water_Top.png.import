@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://coe2187ylykkj"
 path.s3tc="res://.godot/imported/Water_Top.png-8b317431eb3ee19796ad61c456e0abee.s3tc.ctex"
+path.etc2="res://.godot/imported/Water_Top.png-8b317431eb3ee19796ad61c456e0abee.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://ART/Tiles/Water_Top.png"
-dest_files=["res://.godot/imported/Water_Top.png-8b317431eb3ee19796ad61c456e0abee.s3tc.ctex"]
+dest_files=["res://.godot/imported/Water_Top.png-8b317431eb3ee19796ad61c456e0abee.s3tc.ctex", "res://.godot/imported/Water_Top.png-8b317431eb3ee19796ad61c456e0abee.etc2.ctex"]
 
 [params]
 

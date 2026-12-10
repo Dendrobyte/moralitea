@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://drthm53m2pvud"
 path.s3tc="res://.godot/imported/OldMan.png-861c0bfc19a241a84c753a2b8dbb63b7.s3tc.ctex"
+path.etc2="res://.godot/imported/OldMan.png-861c0bfc19a241a84c753a2b8dbb63b7.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/drawings/OldMan.png"
-dest_files=["res://.godot/imported/OldMan.png-861c0bfc19a241a84c753a2b8dbb63b7.s3tc.ctex"]
+dest_files=["res://.godot/imported/OldMan.png-861c0bfc19a241a84c753a2b8dbb63b7.s3tc.ctex", "res://.godot/imported/OldMan.png-861c0bfc19a241a84c753a2b8dbb63b7.etc2.ctex"]
 
 [params]
 

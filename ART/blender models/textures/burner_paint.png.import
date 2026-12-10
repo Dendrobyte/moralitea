@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bu2r4eumqd7iu"
 path.s3tc="res://.godot/imported/burner_paint.png-c4083a2bc3f5f942b4b11592998c1daf.s3tc.ctex"
+path.etc2="res://.godot/imported/burner_paint.png-c4083a2bc3f5f942b4b11592998c1daf.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://ART/blender models/textures/burner_paint.png"
-dest_files=["res://.godot/imported/burner_paint.png-c4083a2bc3f5f942b4b11592998c1daf.s3tc.ctex"]
+dest_files=["res://.godot/imported/burner_paint.png-c4083a2bc3f5f942b4b11592998c1daf.s3tc.ctex", "res://.godot/imported/burner_paint.png-c4083a2bc3f5f942b4b11592998c1daf.etc2.ctex"]
 
 [params]
 

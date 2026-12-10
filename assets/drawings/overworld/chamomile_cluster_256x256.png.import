@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://drhret326m3jm"
 path.s3tc="res://.godot/imported/chamomile_cluster_256x256.png-7e3c403df68b3c888b46c8dd3f010f9b.s3tc.ctex"
+path.etc2="res://.godot/imported/chamomile_cluster_256x256.png-7e3c403df68b3c888b46c8dd3f010f9b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/drawings/overworld/chamomile_cluster_256x256.png"
-dest_files=["res://.godot/imported/chamomile_cluster_256x256.png-7e3c403df68b3c888b46c8dd3f010f9b.s3tc.ctex"]
+dest_files=["res://.godot/imported/chamomile_cluster_256x256.png-7e3c403df68b3c888b46c8dd3f010f9b.s3tc.ctex", "res://.godot/imported/chamomile_cluster_256x256.png-7e3c403df68b3c888b46c8dd3f010f9b.etc2.ctex"]
 
 [params]
 

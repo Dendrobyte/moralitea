@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://tu7y3gor53h0"
 path.s3tc="res://.godot/imported/Citadel_Wall.png-d4feb9327c3485d5336371e6a65dc0e7.s3tc.ctex"
+path.etc2="res://.godot/imported/Citadel_Wall.png-d4feb9327c3485d5336371e6a65dc0e7.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://ART/Tiles/Citadel_Wall.png"
-dest_files=["res://.godot/imported/Citadel_Wall.png-d4feb9327c3485d5336371e6a65dc0e7.s3tc.ctex"]
+dest_files=["res://.godot/imported/Citadel_Wall.png-d4feb9327c3485d5336371e6a65dc0e7.s3tc.ctex", "res://.godot/imported/Citadel_Wall.png-d4feb9327c3485d5336371e6a65dc0e7.etc2.ctex"]
 
 [params]
 

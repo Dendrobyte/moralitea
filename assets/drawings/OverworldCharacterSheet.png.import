@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c63avjaxyfbvt"
 path.s3tc="res://.godot/imported/OverworldCharacterSheet.png-07a2eaa29992decc9b4d80cbde859b4e.s3tc.ctex"
+path.etc2="res://.godot/imported/OverworldCharacterSheet.png-07a2eaa29992decc9b4d80cbde859b4e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/drawings/OverworldCharacterSheet.png"
-dest_files=["res://.godot/imported/OverworldCharacterSheet.png-07a2eaa29992decc9b4d80cbde859b4e.s3tc.ctex"]
+dest_files=["res://.godot/imported/OverworldCharacterSheet.png-07a2eaa29992decc9b4d80cbde859b4e.s3tc.ctex", "res://.godot/imported/OverworldCharacterSheet.png-07a2eaa29992decc9b4d80cbde859b4e.etc2.ctex"]
 
 [params]
 

@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dxemkcnwnwrx3"
 path.s3tc="res://.godot/imported/brewing_env_coal_paint.png-bbf0d0db517b2d757d761f432154ad8a.s3tc.ctex"
+path.etc2="res://.godot/imported/brewing_env_coal_paint.png-bbf0d0db517b2d757d761f432154ad8a.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://ART/blender models/brewing_env_coal_paint.png"
-dest_files=["res://.godot/imported/brewing_env_coal_paint.png-bbf0d0db517b2d757d761f432154ad8a.s3tc.ctex"]
+dest_files=["res://.godot/imported/brewing_env_coal_paint.png-bbf0d0db517b2d757d761f432154ad8a.s3tc.ctex", "res://.godot/imported/brewing_env_coal_paint.png-bbf0d0db517b2d757d761f432154ad8a.etc2.ctex"]
 
 [params]
 
