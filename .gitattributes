@@ -1,2 +1,4 @@
 # Normalize EOL for all files that Git considers text files.
 * text=auto eol=lf
+/Users/merk/Documents/moraliteas/ART filter=lfs diff=lfs merge=lfs -text
+/Users/merk/Documents/moraliteas/assets filter=lfs diff=lfs merge=lfs -text
