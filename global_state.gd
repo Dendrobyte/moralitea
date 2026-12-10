@@ -125,13 +125,19 @@ var BREWING_CHAPTER_CUSTOMER_ORDER = {
 		{"name": "OldMan", "pref": TEA_TYPES.BULLET_GREEN},
 		{"name": "Mercenary", "pref": TEA_TYPES.OOLONG},
 		{"name": "Forg", "pref": TEA_TYPES.BULLET_GREEN},
-		].map(func(serve: Dictionary) -> Dictionary: return serve.merged({"metadata": 3})),
+		{"name": "Bystander", "pref": TEA_TYPES.LAVENDER_MINT},
+		{"name": "SketchyFarmer", "pref": TEA_TYPES.WHITE},
+		].map(func(serve: Dictionary) -> Dictionary: return serve.merged({"metadata": 3}) if !serve.has("metadata") else serve),
 	4: [ # this is 3 and army ending (conditional in the customer actions), all need the 4 metadata
 		{"name": "OldMan", "pref": TEA_TYPES.ENGLISH_BREAKFAST},
 		{"name": "Mercenary", "pref": TEA_TYPES.LAVENDER_MINT},
+		{"name": "SoldierFine", "pref": TEA_TYPES.ENGLISH_BREAKFAST, "metadata": 41},
+		{"name": "SoldierFine", "pref": TEA_TYPES.BULLET_GREEN},
+		{"name": "SketchyFarmer", "pref": TEA_TYPES.OOLONG},
 		].map(func(serve: Dictionary) -> Dictionary: return serve.merged({"metadata": 4})),
 	5: [ # this is 5 and empty ending
 		{"name": "OldMan", "pref": TEA_TYPES.BULLET_GREEN},
+		{"name": "SketchyFarmer", "pref": TEA_TYPES.LEMON_GINGER},
 		].map(func(serve: Dictionary) -> Dictionary: return serve.merged({"metadata": 5})),
 }
 

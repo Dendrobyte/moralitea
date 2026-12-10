@@ -48,6 +48,72 @@ title: Brewing_Chapter3_Forg3
 // I think some concrete reward that is surprising / nonexistent character would be nice.
 // The army equivalent would be thanked by the emperor.
 
+title: Brewing_Chapter3_Bystander3
+---
+<<if $is_served == false>>
+    Bystander: I never considered stopping in since it's just tea...
+    Bystander: Though it seems it'd be an oversight given this is the new stopping point for travelers in this town
+    Bystander: I'll take something to help my sore throat, if you will
+<<elseif $is_served == true and $is_pref == true>>
+    Bystander: Just the smell is showing me why, interesting
+<<else>>
+    Bystander: Not quite sure I get it, but I'll stop by again when I return
+<<endif>>
+===
+
+title: Brewing_Chapter3_SketchyFarmer3
+---
+<<if $is_served == false>>
+    SketchyFarmer: Well, we live with our choices.
+    SketchyFarmer: If only the dev stuck with this prototype to see how the overworld changes and our choices affect the the town
+    SketchyFarmer: Anywho- I'll take a white tea
+<<elseif $is_served == true and $is_pref == true>>
+    SketchyFarmer: Well spot on!
+<<else>>
+    SketchyFarmer: Alright, that felt personal
+<<endif>>
+===
+
+
+// ARMY ENDINGS
+title: Brewing_Chapter3_OldMan4
+---
+<<if $is_served == false>>
+    Old Man: Despite what people say in town about you, I'm sure your efforts are well appreciated in the Citadel
+    Old Man: You were given a medal, after all. Does it suit you?
+    Old Man: I'll take the usual
+<<elseif $is_served == true and $is_pref == true>>
+    Old Man: You chose to come back here for a reason, and I hope that reason was making me my tea! Haha
+<<else>>
+    Old Man: Though if they do appreciate your serving, why did you choose to return here?
+<<endif>>
+===
+
+title: Brewing_Chapter3_SoldierFine41
+---
+<<if $is_served == false>>
+    Soldier: Well, if it ain't the famous tea seller!
+    Soldier: I keep hearing about you, let's see what it's all about, eh? // purposely doesn't give you anything to work off of
+<<elseif $is_served == true and $is_pref == true>>
+    Soldier: Hmm yea okay not bad...
+<<else>>
+    Soldier: Is this a joke? How did this help an army?
+<<endif>>
+===
+
+title: Brewing_Chapter3_SoldierFine42
+---
+<<if $is_served == false>>
+    Soldier: Hello, Tea Seller! You may not remember me, but your tea healed my broken foot.
+    Soldier: I'm surprised you didn't choose to work in the Citadel's apothecary
+    Soldier: Nonetheless, I'd love something energizing!
+<<elseif $is_served == true and $is_pref == true>>
+    Soldier: Perfect, thank you!
+<<else>>
+    Soldier: Did... you not have any green tea?
+<<endif>>
+===
+
 title: Brewing_Chapter3_CHARACTER3
 ---
 <<if $is_served == false>>
@@ -56,28 +122,29 @@ title: Brewing_Chapter3_CHARACTER3
 <<endif>>
 ===
 
-// ARMY ENDINGS
-title: Brewing_Chapter3_OldMan4
----
-<<if $is_served == false>>
-    Old Man: This is old man army ending text!
-<<elseif $is_served == true and $is_pref == true>>
-    Old Man: That's my pref!
-<<else>>
-    Old Man: That's not my pref!
-<<endif>>
-===
-
 title: Brewing_Chapter3_Mercenary4
 ---
 <<if $is_served == false>>
     Mercenary: I'm pretty baffled by what you did when it came down to it.
     Mercenary: If there wasn't money involved, I'm not sure why you'd even do anything. You should definitely try to get some coin out of the General.
-    Mercenary: I'm helping some Sketchy Farmer get around and it's a bit questionable... but he pays wlel. Got anything to put me at ease?
+    Mercenary: I'm helping some Sketchy Farmer get around and it's a bit questionable... but he pays well. Got anything to put me at ease?
 <<elseif $is_served == true and $is_pref == true>>
     Mercenary: Ah that's the stuff, can't quite give me a sense of morals though.
 <<else>>
     Mercenary: Huh, not quite what I expected. Guess I'll trudge on with a blind eye as I always do.
+<<endif>>
+===
+
+title: Brewing_Chapter3_SketchyFarmer4
+---
+<<if $is_served == false>>
+    SketchyFarmer: Well, we live with our choices.
+    SketchyFarmer: If only the dev stuck with this prototype to see how the overworld changes and our choices affect the the town
+    SketchyFarmer: Anywho- I'll take a white tea to heal and relax
+<<elseif $is_served == true and $is_pref == true>>
+    SketchyFarmer: A sly one you are... or did you maliciously give me an energizing tea?
+<<else>>
+    SketchyFarmer: Haha, tricked ya. People lie, even me, a scripted set of pixels about to fade into the wind
 <<endif>>
 ===
 
@@ -94,5 +161,16 @@ title: Brewing_Chapter3_OldMan5
     Old Man: Thanks.
 <<else>>
     Old Man: ... at least you made a choice
+<<endif>>
+===
+
+title: Brewing_Chapter3_SketchyFarmer5
+---
+<<if $is_served == false>>
+    Sketchy Farmer: Do our choices matter anyway?
+<<elseif $is_served == true and $is_pref == true>>
+    Sketchy Farmer: Of course they do, for its the consequences that change the world around us
+<<else>>
+    Sketchy Farmer: Perhaps you care not for the consequences then
 <<endif>>
 ===
