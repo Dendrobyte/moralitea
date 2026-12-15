@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://dhykoewp7fxie"]
+
+[ext_resource type="Script" uid="uid://bap3sbchxv811" path="res://pop_up_menu.gd" id="1_x08nn"]
+[ext_resource type="FontFile" uid="uid://drkyymsqomrhx" path="res://assets/ui/Leander.ttf" id="2_w4ddo"]
+[ext_resource type="Texture2D" uid="uid://dtywwguakuame" path="res://ART/kenney_input-prompts_1.4.1/Keyboard & Mouse/Default/keyboard_w.png" id="3_pse7c"]
+[ext_resource type="Texture2D" uid="uid://dfvhgab788jgi" path="res://ART/kenney_input-prompts_1.4.1/Keyboard & Mouse/Default/keyboard_s.png" id="4_tsrd8"]
+[ext_resource type="Texture2D" uid="uid://djm6mdcwaf354" path="res://ART/kenney_input-prompts_1.4.1/Keyboard & Mouse/Default/keyboard_d.png" id="5_vgcy8"]
+[ext_resource type="Texture2D" uid="uid://c5161rtkkjj15" path="res://ART/kenney_input-prompts_1.4.1/Keyboard & Mouse/Default/keyboard_a.png" id="6_fr1u3"]
+[ext_resource type="Texture2D" uid="uid://clm12fqyeqitx" path="res://ART/kenney_input-prompts_1.4.1/Keyboard & Mouse/Default/keyboard_shift.png" id="7_pse7c"]
+
+[sub_resource type="Theme" id="Theme_x08nn"]
+default_font = ExtResource("2_w4ddo")
+default_font_size = 138
+
+[sub_resource type="QuadMesh" id="QuadMesh_x08nn"]
+resource_local_to_scene = true
+size = Vector2(3, 2)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_w4ddo"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x08nn"]
+resource_local_to_scene = true
+transparency = 1
+albedo_texture = SubResource("ViewportTexture_w4ddo")
+
+[node name="PopUpMenu" type="Node3D" unique_id=1887252733]
+script = ExtResource("1_x08nn")
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=305960500]
+transparent_bg = true
+size = Vector2i(1920, 1080)
+
+[node name="UI" type="Control" parent="SubViewport" unique_id=1400328152]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Move" type="Control" parent="SubViewport/UI" unique_id=1169933993]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="SubViewport/UI/Move" unique_id=683759748]
+layout_mode = 0
+offset_left = 358.0
+offset_top = 130.0
+offset_right = 700.0
+offset_bottom = 269.0
+theme = SubResource("Theme_x08nn")
+text = "Move"
+fit_content = true
+autowrap_mode = 0
+horizontal_alignment = 1
+
+[node name="KeyboardW" type="Sprite2D" parent="SubViewport/UI/Move" unique_id=1663017299]
+texture_filter = 1
+position = Vector2(532.496, 469.5)
+scale = Vector2(3.328125, 3.328125)
+texture = ExtResource("3_pse7c")
+
+[node name="KeyboardS" type="Sprite2D" parent="SubViewport/UI/Move" unique_id=1567516903]
+position = Vector2(532.4959, 645.5)
+scale = Vector2(3.328, 3.328)
+texture = ExtResource("4_tsrd8")
+
+[node name="KeyboardD" type="Sprite2D" parent="SubViewport/UI/Move" unique_id=111541608]
+position = Vector2(708.4959, 645.5)
+scale = Vector2(3.328, 3.328)
+texture = ExtResource("5_vgcy8")
+
+[node name="KeyboardA" type="Sprite2D" parent="SubViewport/UI/Move" unique_id=2044559589]
+position = Vector2(356.4959, 645.5)
+scale = Vector2(3.328, 3.328)
+texture = ExtResource("6_fr1u3")
+
+[node name="Run" type="Control" parent="SubViewport/UI" unique_id=633896964]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="SubViewport/UI/Run" unique_id=2047048946]
+layout_mode = 0
+offset_left = 1229.0
+offset_top = 130.0
+offset_right = 1571.0
+offset_bottom = 269.0
+theme = SubResource("Theme_x08nn")
+text = "Run"
+fit_content = true
+autowrap_mode = 0
+horizontal_alignment = 1
+
+[node name="KeyboardShift" type="Sprite2D" parent="SubViewport/UI/Run" unique_id=1964509322]
+position = Vector2(1406, 532)
+scale = Vector2(8.0625, 8.0625)
+texture = ExtResource("7_pse7c")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=656697100]
+mesh = SubResource("QuadMesh_x08nn")
+surface_material_override/0 = SubResource("StandardMaterial3D_x08nn")

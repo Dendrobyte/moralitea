@@ -9,12 +9,13 @@ class_name CharacterController
 # @export var camera: Camera3D # I don't think the character controller needs to know about the camera
 
 # Assigned in _ready func
-@export var narrative_controller: NarrativeController
-@export var dialogue_runner: Node
+var narrative_controller: NarrativeController
+var dialogue_runner: Node
 
 var target_velocity = Vector3.ZERO
 
 var bottom_center = 0 # y value representing bottom of the image
+@export var popup_menu: Node3D
 
 func _ready():
 	sprite.frame = 1
@@ -97,10 +98,12 @@ func _physics_process(_delta):
 		global_position.y = result.position.y
 
 	if direction != Vector3.ZERO and result:
+		popup_menu.get_node("SubViewport/UI/Move").hide()
 		direction = direction.normalized()
 		# TODO: Update the sprite shown here based on direction
 		# Sprint key | TODO: Change to an action (for controller support, if ever)
 		if Input.is_key_pressed(KEY_SHIFT):
+			popup_menu.get_node("SubViewport/UI/Run").hide()
 			target_velocity.x = direction.x * run_speed
 			target_velocity.z = direction.z * run_speed
 		else:

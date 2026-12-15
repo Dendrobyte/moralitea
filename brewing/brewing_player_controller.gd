@@ -21,7 +21,7 @@ var has_overlay = false
 
 # Some text as a temporary visual indicator of where I am and what's updating where
 func _ready():
-	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	original_camera_transform = $Camera3D.transform
 
 func _input(event):
