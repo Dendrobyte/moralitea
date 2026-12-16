@@ -49,14 +49,14 @@ environment = SubResource("Environment_13bsa")
 camera_attributes = SubResource("CameraAttributesPhysical_5ou8s")
 
 [node name="Character" parent="." unique_id=862054798 node_paths=PackedStringArray("popup_menu") instance=ExtResource("2_wxdv6")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -46.727394, 7.7783947, 3.6770325)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -73.63486, 7.7783947, 12.473286)
 popup_menu = NodePath("../PopUpMenu")
 
 [node name="PopUpMenu" parent="." unique_id=1887252733 instance=ExtResource("3_bp8rp")]
-transform = Transform3D(1.987961, 0, 0, 0, 1.7947963, 0.3793093, 0, -0.47112143, 1.4450265, -46.813892, 12, 2.045045)
+transform = Transform3D(1.987961, 0, 0, 0, 1.7947963, 0.3793093, 0, -0.47112143, 1.4450265, -73.72135, 12, 10.841298)
 
 [node name="CameraAnimBody3D" type="AnimatableBody3D" parent="." unique_id=2113571100 node_paths=PackedStringArray("character")]
-transform = Transform3D(1, 0, 0, 0, 0.9716643, 0.23636502, 0, -0.23636502, 0.9716643, -46.685326, 11.565157, 10.067379)
+transform = Transform3D(1, 0, 0, 0, 0.9716643, 0.23636502, 0, -0.23636502, 0.9716643, -73.59279, 11.565157, 18.863632)
 script = ExtResource("3_13bsa")
 character = NodePath("../Character")
 
@@ -81,15 +81,15 @@ transform = Transform3D(0.9747612, 0.10673807, -0.19608063, 2.8755231e-08, 0.878
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.913579, 7.725336, -1.156765)
 
 [node name="Bystander" parent="NPCs" unique_id=264516795 instance=ExtResource("9_ipeki")]
-transform = Transform3D(0.29774082, 0, -0.036747906, 0, 0.3, 0, 0.036747906, 0, 0.29774082, -49.814823, 1.0853243, 23.454798)
+transform = Transform3D(0.29774082, 0, -0.036747906, 0, 0.3, 0, 0.036747906, 0, 0.29774082, -54.440304, 1.0853243, 27.18383)
 texture = ExtResource("10_13bsa")
 
 [node name="Mercenary" parent="NPCs" unique_id=1602502584 instance=ExtResource("9_ipeki")]
-transform = Transform3D(0.28138667, 0, -0.10402667, 0, 0.3, 0, 0.10402667, 0, 0.28138667, -43.286854, 1.239027, 0.71305466)
+transform = Transform3D(0.28138667, 0, -0.10402667, 0, 0.3, 0, 0.10402667, 0, 0.28138667, -24.3093, 1.239027, 11.895836)
 texture = ExtResource("11_bp8rp")
 
 [node name="SketchyFarmer" parent="NPCs" unique_id=539337291 instance=ExtResource("9_ipeki")]
-transform = Transform3D(0.28138667, 0, -0.10402667, 0, 0.3, 0, 0.10402667, 0, 0.28138667, -44.42456, 1.0431309, -0.47166538)
+transform = Transform3D(0.28138667, 0, -0.10402667, 0, 0.3, 0, 0.10402667, 0, 0.28138667, -25.447002, 1.0431309, 10.711116)
 texture = ExtResource("11_13bsa")
 
 [node name="CitadelGuard" parent="NPCs" unique_id=1062812291 instance=ExtResource("9_ipeki")]
@@ -98,15 +98,15 @@ visible = false
 texture = ExtResource("12_13bsa")
 
 [node name="OldMan" parent="NPCs" unique_id=670409553 instance=ExtResource("9_ipeki")]
-transform = Transform3D(-0.29999977, 0, -0.0003927206, 0, 0.3, 0, 0.0003927206, 0, -0.29999977, 5.990056, 1.1196766, 10.685589)
+transform = Transform3D(-0.29999977, 0, -0.0003927206, 0, 0.3, 0, 0.0003927206, 0, -0.29999977, -30.34605, 1.1196766, 35.834167)
 texture = ExtResource("10_ps3ke")
 
 [node name="Forg" parent="NPCs" unique_id=977840974 instance=ExtResource("9_ipeki")]
-transform = Transform3D(0.29940873, -0.0019083824, -0.018728932, 0.001854592, 0.29999286, -0.00091943634, 0.018734334, 0.0008018424, 0.29941338, 17.896832, 1.08109, -25.182316)
+transform = Transform3D(0.29940873, -0.0019083816, -0.018728932, 0.0018545912, 0.29999286, -0.0009194363, 0.018734334, 0.0008018424, 0.29941338, -43.31905, 1.08109, 2.1846066)
 texture = ExtResource("11_ps3ke")
 
 [node name="SadGuard" parent="NPCs" unique_id=853644851 instance=ExtResource("9_ipeki")]
-transform = Transform3D(0.26700443, -0.0010316288, -0.13677567, 0.0010381982, 0.29999813, -0.00023602998, 0.13677563, -0.00026326402, 0.2670063, -19.571377, 0.98270416, -6.364895)
+transform = Transform3D(0.26700443, -0.0010316283, -0.13677567, 0.0010381979, 0.29999813, -0.00023602993, 0.13677563, -0.00026326394, 0.2670063, -19.571377, 0.98270416, -6.364895)
 visible = false
 texture = ExtResource("12_f2kuj")
 start_interactable = false
