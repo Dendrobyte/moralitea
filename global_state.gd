@@ -34,6 +34,7 @@ func set_current_scene(scene_name):
 var CURRENT_CHAPTER: int = 1
 func incr_current_chapter():
 	CURRENT_CHAPTER = CURRENT_CHAPTER + 1
+	BREWING_CHAPTER = BREWING_CHAPTER + 1
 
 var ROTATION_ANGLE = {
 	GlobalState.GameMode.OVERWORLD: 0,

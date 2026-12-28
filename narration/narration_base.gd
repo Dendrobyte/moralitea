@@ -10,14 +10,14 @@ extends Control
 
 # Start of the game
 var intro_texts = [
-	"Two years after leaving the Vanguard, you once again find yourself entering the Citadel.",
+	"Two years after leaving the Vanguard, you once again find yourself entering the Citadel (click to continue).",
 	"For over a year now, you've been aiding an Old Man run his tea shop. You've found a certain joy and peace in it.",
 	"That is, until familiar signs of unrest and conspiracy begin to show themselves...",
 ]
 
 # Shows after you serve all the characters on day one
 var end_of_day_one_serving_texts = [
-	"You have found a flow in serving tea to the various townsfolk, and word of your teas' utility spreads.",
+	"You have found a flow in serving tea to the various townsfolk, and word of your teas' utility spreads (click to continue).",
 	"As the demons gain ground, the plants necessary for important tea are sparse and your town is at the edge of a frontier battle.",
 	"You must continue as a resident of the village, yet a person of your nation too.",
 ]
@@ -136,11 +136,11 @@ func _set_font_sizes():
 	# Loosely using generic screen sizes
 	match vp_x:
 		_ when vp_x >= 3800:
-			font_size = 96
-			separation = 72
-		_ when vp_x >= 1900:
 			font_size = 72
 			separation = 64
+		_ when vp_x >= 1900:
+			font_size = 64
+			separation = 48
 		_ when vp_x >= 1100:
 			font_size = 48
 			separation = 32

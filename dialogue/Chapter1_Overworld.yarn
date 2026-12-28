@@ -99,7 +99,9 @@ title: Overworld_SadGuard
 
 title: Overworld_OldMan
 ---
-Old Man: Ah, {$name}! Good to see you back, let's head on in, you can help me serve some tea. I could use some energy for the day ahead.
+Old Man: Ah, {$name}! Good to see you back, let's head on in, you can help me serve some tea.
+Old Man: The tea shop is the big green building! Boy things sure look incomplete around here...
+Old Man: I'll come in after you- I could really use some use some energy for the day ahead with a nice mug of bullet green!
 // Trigger old man walking to the tea shop, just toward it until off screen then you can just queue free or something
 // <<trigger_animation "old_man_approaches_at_gate">>
 ===
