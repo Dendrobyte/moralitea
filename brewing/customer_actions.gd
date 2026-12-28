@@ -97,6 +97,16 @@ func trigger_current_customer_served(cup_tea_type: GlobalState.TEA_TYPES):
 		# Loop the old man
 		if GlobalState.BREWING_CHAPTER == 1 && curr_char_name == "OldMan" && cup_tea_type == curr_char_pref:
 			old_man_served_correct_thing = true
+		elif GlobalState.BREWING_CHAPTER == 1 && curr_char_name == "OldMan" && cup_tea_type != curr_char_pref:
+			# I don't want people to soft lock themselves by not knowing and wasting anything else that was it, despite that taking legitimate effort
+			old_man_served_correct_thing = false
+			# You hate to see it coming
+			var inv_con_group = get_tree().get_nodes_in_group("inventory_controller")
+			if inv_con_group.is_empty():
+				push_error("NO INVENTORY CONTROLLER FOUND FOR ", self, "!")
+			else:
+				var inventory_controller = inv_con_group[0]
+				inventory_controller.replenish(cup_tea_type)
 
 		# If forg gets the healing (white) tea in chapter 2, we haven't served the whole army
 		# A better system built around choices in general, but as this prototype has gone

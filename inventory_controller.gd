@@ -67,3 +67,13 @@ func get_teabag(container_num):
 		curr_info.quantity -= 1
 		num_to_info[GlobalState.BREWING_CHAPTER][container_num] = curr_info
 		return curr_info
+
+# For when old man tutorial loops
+# It updates in the system, but the text doesn't update; at least it's not going to zero
+func replenish(tea_type):
+	var curr_inv = num_to_info[GlobalState.BREWING_CHAPTER]
+	for blob in curr_inv:
+		if blob["type"] == tea_type:
+			blob["quantity"] += 1
+			break
+	num_to_info[GlobalState.BREWING_CHAPTER] = curr_inv
