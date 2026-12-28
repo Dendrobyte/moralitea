@@ -12,7 +12,7 @@ title: Brewing_Chapter2_OldMan
 ---
 <<if $is_served == false>>
     Old Man: It's been difficult out there... You've been holding up great, but I fear the lack of supplies will force important decisions upon our selves.
-    Old Man: I hope you're holding up, I've definitely been holding on to the stress myself
+    Old Man: I've definitely been holding on to the stress myself. I'd love something to help me relax, instead of what I had last time.
 <<elseif $is_served == true and $is_pref == true>>
     Old Man: This will help me relax, thank you! Save the good stuff for others.
     Old Man: Should more injured come by, don't forget that White Tea heals wounds and ailments most effectively!

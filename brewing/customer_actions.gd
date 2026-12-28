@@ -46,7 +46,7 @@ func _ready():
 
 # This is a one-off anyway
 var old_man_served_correct_thing = false
-var served_all_hurt_soldiers = true # assume true until not
+var num_hurt_soldiers_served = 0
 
 var tween
 func trigger_next_customer():
@@ -57,7 +57,8 @@ func trigger_next_customer():
 	if curr_char_idx > len(customers) - 1:
 		# Trigger next narrative screen
 		# Not the best but hopefully it works
-		if GlobalState.CURRENT_CHAPTER == 2 && served_all_hurt_soldiers == true:
+		print("Hurt soldiers served: ", num_hurt_soldiers_served)
+		if GlobalState.CURRENT_CHAPTER == 2 && num_hurt_soldiers_served == 3:
 			GlobalState.ARMY_ENDING = true
 
 		GlobalState.incr_current_chapter()
@@ -104,8 +105,9 @@ func trigger_current_customer_served(cup_tea_type: GlobalState.TEA_TYPES):
 			GlobalState.FORG_ENDING = true
 
 		# If any hurt soldier does not get their healing tea, then we solidify ending as false	
-		if GlobalState.BREWING_CHAPTER == 2 && curr_char_name == "HurtSoldier" && cup_tea_type != curr_char_pref:
-			served_all_hurt_soldiers = false
+		if GlobalState.BREWING_CHAPTER == 2 && curr_char_name == "SoldierHurt" && cup_tea_type == curr_char_pref:
+			print("Aided hurt soldier!")
+			num_hurt_soldiers_served += 1
 		# TODO: If the chapter is 2 and the pref for soldiers match, change outcome
 		# If the pref for forg matches, change outcome
 		char_dialogue_action.emit(curr_char_name, true, cup_tea_type, curr_char_pref, curr_char_metadata)

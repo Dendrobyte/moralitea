@@ -69,7 +69,11 @@ func _ready():
 		# TODO: End screen needs to be handled since we don't have it in the texts array
 		return
 
-	text_node_1.text = all_texts[curr_text_arr_idx][0]
+	if curr_text_arr_idx == 2: # chapter 3 we need to "update" the text_arr to be the correct ending
+		var ending = GlobalState.WHICH_ENDING()
+		text_node_1.text = ending_text_arrs[ending][0]
+	else:
+		text_node_1.text = all_texts[curr_text_arr_idx][0]
 	curr_text += 1
 	cont.hide()
 
